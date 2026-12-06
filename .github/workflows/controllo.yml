@@ -1,0 +1,42 @@
+name: Controllo mazzi trofeo e prezzi box
+
+on:
+  schedule:
+    - cron: "23 */3 * * *" # ogni 3 ore
+  workflow_dispatch:
+    inputs:
+      forza_prezzi:
+        description: "Aggiorna subito anche i prezzi dei box"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: controllo
+  cancel-in-progress: false
+
+jobs:
+  controllo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Mazzi trofeo 17Lands
+        run: node scripts/trofei.mjs
+      - name: Prezzi box Cardmarket
+        env:
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          FORZA_PREZZI: ${{ inputs.forza_prezzi && '1' || '0' }}
+        run: node scripts/prezzi-box.mjs
+      - name: Salva i risultati
+        run: |
+          git config user.name "limited-tracker-bot"
+          git config user.email "limited-tracker-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Aggiornamento automatico $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push

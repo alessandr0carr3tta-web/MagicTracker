@@ -1,0 +1,11 @@
+{
+  "trofei": {
+    "set": ["TRK"],
+    "formati": ["ArenaDirect_Sealed", "Sealed", "TradSealed", "QualifierPlayInSealed", "QualifierPlayInTradSealed"]
+  },
+  "prezziBox": {
+    "attivo": true,
+    "giornoSettimana": 5,
+    "box": []
+  }
+}
