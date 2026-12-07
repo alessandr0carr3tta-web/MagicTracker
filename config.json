@@ -14,7 +14,8 @@
       "Qualifier_D1_Sealed": 6,
       "Qualifier_D2_Sealed": 6,
       "LimitedChampionshipQualifier_Draft1": 7,
-      "LimitedChampionshipQualifier_Draft2": 5
+      "LimitedChampionshipQualifier_Draft2": 5,
+      "TradDraft": 3
     }
   },
   "prezziBox": {
