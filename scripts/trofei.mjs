@@ -9,8 +9,10 @@ const HEADERS = {
   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) LimitedTracker/1.0",
   Referer: "https://www.17lands.com/trophy_decks",
 };
-const eligible = (format, wins) =>
-  wins === 6 || wins === 7 || (wins === 4 && (format === "TradSealed" || format === "QualifierPlayInTradSealed"));
+const isBo3 = (format) => /^Trad|TradSealed$|TradDraft$/.test(format);
+const minBo1 = Number(config.trofei.vittorieMinime ?? 6);
+const minBo3 = Number(config.trofei.vittorieMinimeBo3 ?? 4);
+const eligible = (format, wins) => wins >= (isBo3(format) ? minBo3 : minBo1);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 let failures = 0;

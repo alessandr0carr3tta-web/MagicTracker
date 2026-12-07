@@ -1,7 +1,18 @@
 {
   "trofei": {
-    "set": ["TRK"],
-    "formati": ["ArenaDirect_Sealed", "Sealed", "TradSealed", "QualifierPlayInSealed", "QualifierPlayInTradSealed"]
+    "_istruzioni": "set = codici espansione (es. TRK). formati = modalità 17Lands da controllare. Formati disponibili: ArenaDirect_Sealed, Sealed, TradSealed, QualifierPlayInSealed, QualifierPlayInTradSealed, PremierDraft, TradDraft, PickTwoDraft. vittorieMinime = Bo1 (max 7), vittorieMinimeBo3 = formati Trad/Bo3 (max 4).",
+    "set": [
+      "TRK"
+    ],
+    "formati": [
+      "ArenaDirect_Sealed",
+      "Sealed",
+      "TradSealed",
+      "QualifierPlayInSealed",
+      "QualifierPlayInTradSealed"
+    ],
+    "vittorieMinime": 6,
+    "vittorieMinimeBo3": 4
   },
   "prezziBox": {
     "attivo": true,
