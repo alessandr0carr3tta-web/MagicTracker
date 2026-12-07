@@ -9,6 +9,10 @@ on:
         description: "Aggiorna subito anche i prezzi dei box"
         type: boolean
         default: false
+      sonda_formati:
+        description: "Solo test: nomi di modalità 17Lands da provare, separati da virgola"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -26,9 +30,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Test modalità 17Lands
+        if: ${{ inputs.sonda_formati != '' }}
+        env:
+          SONDA_FORMATI: ${{ inputs.sonda_formati }}
+        run: node scripts/sonda.mjs
       - name: Mazzi trofeo 17Lands
+        if: ${{ inputs.sonda_formati == '' }}
         run: node scripts/trofei.mjs
       - name: Prezzi box Cardmarket
+        if: ${{ inputs.sonda_formati == '' }}
         env:
           FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
           FORZA_PREZZI: ${{ inputs.forza_prezzi && '1' || '0' }}
