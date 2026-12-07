@@ -1599,7 +1599,1927 @@
    "format": "PremierDraft",
    "tipo": "draft",
    "first_seen": "2026-12-07T20:38:13.640Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Diamond-3",
+    "end_rank": "Diamond-2",
+    "colors": "BGw",
+    "aggregate_id": "ff0d9bdb2cc84e59ada7c5a9b4dd98d7",
+    "deck_index": 0,
+    "time": "2026-12-07 20:46:38",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:18.976Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Platinum-4",
+    "end_rank": "Platinum-3",
+    "colors": "UGr",
+    "aggregate_id": "bc89f9a32cbe4510a7016d6ff4351f19",
+    "deck_index": 0,
+    "time": "2026-12-07 20:39:33",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:18.976Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGr",
+    "aggregate_id": "744fa8860a2242639057a423cd66f6e9",
+    "deck_index": 0,
+    "time": "2026-11-30 15:09:02",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.359Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "URw",
+    "aggregate_id": "24198022f1174d10b66a6cd1efe835a7",
+    "deck_index": 0,
+    "time": "2026-11-30 14:54:37",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.359Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WUG",
+    "aggregate_id": "259a4e6a1a604a83b0401b9066dedd5f",
+    "deck_index": 0,
+    "time": "2026-11-30 14:54:10",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.359Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WU",
+    "aggregate_id": "f95c4d99d5fb498da526c42c5f5a3654",
+    "deck_index": 1,
+    "time": "2026-11-30 14:01:08",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.359Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "URG",
+    "aggregate_id": "de79cb56c51e483ab0915c23f2f5237d",
+    "deck_index": 0,
+    "time": "2026-11-30 13:05:42",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.359Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WU",
+    "aggregate_id": "69b30b7d824a4919b6674a82ca758990",
+    "deck_index": 2,
+    "time": "2026-11-30 12:57:44",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.359Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BRGwu",
+    "aggregate_id": "535cbab434e64b3a8b65ec089fe9fe88",
+    "deck_index": 0,
+    "time": "2026-11-30 12:46:48",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.359Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WR",
+    "aggregate_id": "98bc8f0ea4cf4ab7afbcd865dd59e969",
+    "deck_index": 0,
+    "time": "2026-11-30 12:12:59",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.359Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UR",
+    "aggregate_id": "a0a23c0fcb6d4350a74224598894c206",
+    "deck_index": 0,
+    "time": "2026-11-30 11:54:58",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.359Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "URG",
+    "aggregate_id": "c2b7cc6eed8d43d88d61ec7496869e4f",
+    "deck_index": 1,
+    "time": "2026-11-30 11:45:35",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBG",
+    "aggregate_id": "593a8b55452f4ebd80fa2408c7f98236",
+    "deck_index": 0,
+    "time": "2026-11-30 11:34:02",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BGu",
+    "aggregate_id": "fc0ca41deec24ba6ba0ab8f0eb3737b8",
+    "deck_index": 1,
+    "time": "2026-11-30 11:29:28",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WG",
+    "aggregate_id": "765809e131cb43d78d759fd534d50881",
+    "deck_index": 0,
+    "time": "2026-11-30 11:13:32",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RGu",
+    "aggregate_id": "64b67b9e33294779894a61a15e3fc436",
+    "deck_index": 0,
+    "time": "2026-11-30 10:15:07",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BG",
+    "aggregate_id": "60e4e268b6724bb890ad06f9b0a3e493",
+    "deck_index": 0,
+    "time": "2026-11-30 10:12:47",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WUG",
+    "aggregate_id": "c65a89cb851e4182a14246659c80a4bd",
+    "deck_index": 0,
+    "time": "2026-11-30 09:28:34",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBRG",
+    "aggregate_id": "7edb9cde883b48f4a413ade983cf7706",
+    "deck_index": 0,
+    "time": "2026-11-30 09:23:38",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UB",
+    "aggregate_id": "b8a5761dd8d74f048d7f8b015a285574",
+    "deck_index": 0,
+    "time": "2026-11-30 09:17:40",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RGb",
+    "aggregate_id": "0e147e14dbf94546b6a31d66cfc407f2",
+    "deck_index": 0,
+    "time": "2026-11-30 09:10:47",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RGb",
+    "aggregate_id": "a53a94125f9a41c0b70308099cc46040",
+    "deck_index": 0,
+    "time": "2026-11-30 08:27:17",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "URG",
+    "aggregate_id": "18f5ae28e84249eba61ae94cdb02c95c",
+    "deck_index": 0,
+    "time": "2026-11-30 08:26:18",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "Gur",
+    "aggregate_id": "a2d3cc03adff4f8c99795872b037f626",
+    "deck_index": 1,
+    "time": "2026-11-30 08:13:58",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WR",
+    "aggregate_id": "93673d7281e24559984aa54fa3beb783",
+    "deck_index": 0,
+    "time": "2026-11-30 08:07:28",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WBg",
+    "aggregate_id": "17e3741ea79049ed80cb35a3a2645d92",
+    "deck_index": 0,
+    "time": "2026-11-30 07:53:32",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WG",
+    "aggregate_id": "6b697f46c23142bab59cf64dea36c168",
+    "deck_index": 0,
+    "time": "2026-11-30 07:46:57",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BG",
+    "aggregate_id": "2cedd72b72844fe2a4cb171dd2f7b285",
+    "deck_index": 0,
+    "time": "2026-11-30 07:01:11",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WG",
+    "aggregate_id": "8de22768af9a4415abac7bd8d70f6ef2",
+    "deck_index": 1,
+    "time": "2026-11-30 06:42:34",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RG",
+    "aggregate_id": "a3578a64ca4244c3838f49001eb54c37",
+    "deck_index": 0,
+    "time": "2026-11-30 06:28:45",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WB",
+    "aggregate_id": "0a426edf8c31441c98ae33b8d7c5392c",
+    "deck_index": 0,
+    "time": "2026-11-30 06:26:35",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGb",
+    "aggregate_id": "b30f040c0d354780a1e9943cca552e21",
+    "deck_index": 0,
+    "time": "2026-11-30 06:20:17",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WB",
+    "aggregate_id": "2613f0a5871146ce80935474d014935e",
+    "deck_index": 0,
+    "time": "2026-11-30 06:10:15",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGwb",
+    "aggregate_id": "df27147539fc4edb92f773c58bff75d8",
+    "deck_index": 0,
+    "time": "2026-11-30 06:06:19",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RG",
+    "aggregate_id": "49739ec98e994795ad83f92dda7dcbf9",
+    "deck_index": 0,
+    "time": "2026-11-30 05:45:04",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGwbr",
+    "aggregate_id": "c9a7eaa87f0548d6b4a4208a2ebdf257",
+    "deck_index": 0,
+    "time": "2026-11-30 05:41:51",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WR",
+    "aggregate_id": "9c81996c0f6545e08cdbeaf2c1a9a377",
+    "deck_index": 0,
+    "time": "2026-11-30 05:17:38",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BR",
+    "aggregate_id": "4508ab753e91453b805c8d0dca5c9727",
+    "deck_index": 0,
+    "time": "2026-11-30 04:57:30",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BR",
+    "aggregate_id": "dac7cd57a5f94c7e91808859804bdf14",
+    "deck_index": 0,
+    "time": "2026-11-30 04:25:59",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WR",
+    "aggregate_id": "43fabe6fd01a40f7ae7ce0208919f07b",
+    "deck_index": 0,
+    "time": "2026-11-30 04:18:11",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BR",
+    "aggregate_id": "46c197cbb8224050be2635d7c10b0b8d",
+    "deck_index": 0,
+    "time": "2026-11-30 04:11:40",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WR",
+    "aggregate_id": "7c8dd24c9b8b44619e751e5441fcc747",
+    "deck_index": 0,
+    "time": "2026-11-30 04:07:58",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WB",
+    "aggregate_id": "7ca0040d058549059c2cb73315b334a5",
+    "deck_index": 1,
+    "time": "2026-11-30 04:00:43",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WR",
+    "aggregate_id": "fccca59f451246ad932544df51b3a87d",
+    "deck_index": 0,
+    "time": "2026-11-30 03:42:57",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WB",
+    "aggregate_id": "01cc096e45cd443d932ab5611a94e279",
+    "deck_index": 1,
+    "time": "2026-11-30 03:36:03",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGwb",
+    "aggregate_id": "025c3e6477244ac5b00897f6b7ce4a79",
+    "deck_index": 1,
+    "time": "2026-11-30 03:30:54",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BGu",
+    "aggregate_id": "d0e90c03d4d34089ae62bfbf1d4264e3",
+    "deck_index": 0,
+    "time": "2026-11-30 03:23:18",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UR",
+    "aggregate_id": "cfd8903061664f0d8753772e15ff2926",
+    "deck_index": 0,
+    "time": "2026-11-30 03:13:32",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UR",
+    "aggregate_id": "39f7b9b4fc164db79d11a65e9674a3e5",
+    "deck_index": 0,
+    "time": "2026-11-30 03:08:39",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGw",
+    "aggregate_id": "dd445fd4849e40b0bb9ff11905b0f848",
+    "deck_index": 0,
+    "time": "2026-11-30 03:07:24",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RG",
+    "aggregate_id": "bf1479e9c89c4f85a13d559e4495f15a",
+    "deck_index": 0,
+    "time": "2026-11-30 03:05:43",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WU",
+    "aggregate_id": "816a386609154d249a1c2e429290e0aa",
+    "deck_index": 0,
+    "time": "2026-11-30 03:03:42",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WR",
+    "aggregate_id": "7b55f59c589a40eab94112041e708964",
+    "deck_index": 1,
+    "time": "2026-11-30 02:53:09",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BR",
+    "aggregate_id": "bdb0fce4d4184ffc95c2b680490289c3",
+    "deck_index": 0,
+    "time": "2026-11-30 02:44:21",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WB",
+    "aggregate_id": "8351c31eafb54a17adee92b632b1335f",
+    "deck_index": 1,
+    "time": "2026-11-30 02:33:11",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RG",
+    "aggregate_id": "342541e576ac4d4faa5785da034ada50",
+    "deck_index": 0,
+    "time": "2026-11-30 02:29:40",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WB",
+    "aggregate_id": "72d74a6d5ae34bb1b8a18bdf1947cd28",
+    "deck_index": 0,
+    "time": "2026-11-30 02:23:20",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BGur",
+    "aggregate_id": "25f67016d1c0462488f18e86ad2206ce",
+    "deck_index": 0,
+    "time": "2026-11-30 02:14:49",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RGb",
+    "aggregate_id": "45ba3f2f8e95483db526440557eedff2",
+    "deck_index": 0,
+    "time": "2026-11-30 02:06:28",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BG",
+    "aggregate_id": "21c6b6e5dc514cfca5f5ae039d3cee9d",
+    "deck_index": 0,
+    "time": "2026-11-30 01:58:17",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BG",
+    "aggregate_id": "1bde21495adf460bbf090b44b472a2fd",
+    "deck_index": 0,
+    "time": "2026-11-30 01:36:17",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBG",
+    "aggregate_id": "fd7038ee51794752bc10c1f44c8745f0",
+    "deck_index": 0,
+    "time": "2026-11-30 01:31:05",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WU",
+    "aggregate_id": "78b3e6f9b19a471296fcf6b10fc572c6",
+    "deck_index": 0,
+    "time": "2026-11-30 01:13:25",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RG",
+    "aggregate_id": "470a288f27d3427abe98ff4e9fde9555",
+    "deck_index": 0,
+    "time": "2026-11-30 00:48:11",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WG",
+    "aggregate_id": "d853867ec4144125a856e9d3a0feff7b",
+    "deck_index": 0,
+    "time": "2026-11-30 00:30:09",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BG",
+    "aggregate_id": "0f7efe2fd3844e5db4dc88b4cb4c6767",
+    "deck_index": 0,
+    "time": "2026-11-30 00:20:29",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBGwr",
+    "aggregate_id": "8f0f05be7fc14ec4ba1baf7bef72fe92",
+    "deck_index": 0,
+    "time": "2026-11-30 00:01:34",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BR",
+    "aggregate_id": "0a5babfb9ca14af5a0f989825a2c5682",
+    "deck_index": 0,
+    "time": "2026-11-29 23:48:35",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UB",
+    "aggregate_id": "bf651cb202ee489dac2e33d45a7d48e7",
+    "deck_index": 1,
+    "time": "2026-11-29 23:48:34",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UR",
+    "aggregate_id": "5b01d274b70d4e6fb872b99d83f92ea3",
+    "deck_index": 1,
+    "time": "2026-11-29 23:48:00",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RG",
+    "aggregate_id": "5d53fb215b254520bbcfd2d76d6699b4",
+    "deck_index": 0,
+    "time": "2026-11-29 23:47:21",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WR",
+    "aggregate_id": "d9d27d3a8c0a468a9efdb90b14a824ca",
+    "deck_index": 0,
+    "time": "2026-11-29 23:47:02",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGwr",
+    "aggregate_id": "c683d479b24648dfa482f26a188f28e9",
+    "deck_index": 0,
+    "time": "2026-11-29 23:42:27",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "URG",
+    "aggregate_id": "a00e1b2462ec4a45a26d6adf54e91fa6",
+    "deck_index": 0,
+    "time": "2026-11-29 23:22:14",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WRGu",
+    "aggregate_id": "d8425f8949264587b1db695eb6f85e53",
+    "deck_index": 1,
+    "time": "2026-11-29 23:21:23",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WB",
+    "aggregate_id": "2fc3dc85ffdd437fbe00e510e8730016",
+    "deck_index": 1,
+    "time": "2026-11-29 23:14:15",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WU",
+    "aggregate_id": "c65500921c334e01a1d143b834bb0f12",
+    "deck_index": 1,
+    "time": "2026-11-29 23:00:43",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WBur",
+    "aggregate_id": "ca7d77ea81544d22a7bb73a998e8220a",
+    "deck_index": 0,
+    "time": "2026-11-29 22:46:16",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BR",
+    "aggregate_id": "8ff88190169f4999be9fc469754b491b",
+    "deck_index": 0,
+    "time": "2026-11-29 22:41:15",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BGr",
+    "aggregate_id": "bb044427c5ba48da981f6137d6a28b96",
+    "deck_index": 1,
+    "time": "2026-11-29 22:31:41",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UB",
+    "aggregate_id": "f058530d8931497fbee2315dff9b0710",
+    "deck_index": 1,
+    "time": "2026-11-29 22:21:55",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBg",
+    "aggregate_id": "828fcb552d8a4e4480eda5cf3e813acb",
+    "deck_index": 0,
+    "time": "2026-11-29 22:06:21",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BG",
+    "aggregate_id": "3cc2d29379a34472891f1cfea625fe33",
+    "deck_index": 0,
+    "time": "2026-11-29 21:52:40",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UR",
+    "aggregate_id": "0e5d86585ad54188857904aca733f802",
+    "deck_index": 0,
+    "time": "2026-11-29 21:29:12",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BR",
+    "aggregate_id": "fefe467af42c428bb73b0dc268ad4e90",
+    "deck_index": 0,
+    "time": "2026-11-29 21:27:20",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBGw",
+    "aggregate_id": "817a484438e9424b89d0a42948f3c93d",
+    "deck_index": 0,
+    "time": "2026-11-29 21:22:57",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BG",
+    "aggregate_id": "e66be643f19040df801c99b0335fd792",
+    "deck_index": 0,
+    "time": "2026-11-29 21:18:59",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGwbr",
+    "aggregate_id": "93fb2c2fdb7f436396fc3684a48bdd55",
+    "deck_index": 0,
+    "time": "2026-11-29 21:06:46",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBGr",
+    "aggregate_id": "4ac88c1e78ea4e8abaa728709f2ee511",
+    "deck_index": 0,
+    "time": "2026-11-29 20:58:02",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGwb",
+    "aggregate_id": "f954ce4ffa1f4ff098a5b788d0ed0c42",
+    "deck_index": 0,
+    "time": "2026-11-29 20:52:30",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RG",
+    "aggregate_id": "a30ea9fb38f742188d4b9b6e73f0fbb0",
+    "deck_index": 1,
+    "time": "2026-11-29 20:44:09",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGb",
+    "aggregate_id": "5b681fcd4ce74ee59ecf6cdbb457e0ca",
+    "deck_index": 2,
+    "time": "2026-11-29 20:26:16",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WG",
+    "aggregate_id": "a2c5af42d38c4c7a881af1465521b4ac",
+    "deck_index": 0,
+    "time": "2026-11-29 20:16:16",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGb",
+    "aggregate_id": "baa44201a719480580aa9c0fc3d49022",
+    "deck_index": 0,
+    "time": "2026-11-29 20:09:18",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BGr",
+    "aggregate_id": "65d9478d8e7f4068b291a29b3ce3768c",
+    "deck_index": 0,
+    "time": "2026-11-29 20:08:57",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BGw",
+    "aggregate_id": "f1d328fc34a04bf7b64accf21e46bcb1",
+    "deck_index": 0,
+    "time": "2026-11-29 20:05:00",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BGr",
+    "aggregate_id": "c5f3c4a050984736ad2b28d9dd555354",
+    "deck_index": 0,
+    "time": "2026-11-29 20:03:11",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGr",
+    "aggregate_id": "0605ee92df914293b597abdd98d9a756",
+    "deck_index": 0,
+    "time": "2026-11-29 19:58:38",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WG",
+    "aggregate_id": "8de718cc1cc84f808d2ea2183a01e06a",
+    "deck_index": 0,
+    "time": "2026-11-29 19:54:52",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BG",
+    "aggregate_id": "75094ce1d1b7451e9a9a767549b5c1d7",
+    "deck_index": 0,
+    "time": "2026-11-29 19:37:25",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BRG",
+    "aggregate_id": "327b2cb740ed433bbbca33f1a167f91c",
+    "deck_index": 1,
+    "time": "2026-11-29 19:27:36",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BR",
+    "aggregate_id": "738a3cd40419433ebebfb5f0ca26ebcd",
+    "deck_index": 0,
+    "time": "2026-11-29 19:25:30",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft1",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:34.360Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBG",
+    "aggregate_id": "f4fdaf2fa610434aa102c6b44bae73b7",
+    "deck_index": 0,
+    "time": "2026-11-30 13:27:34",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBG",
+    "aggregate_id": "78230a73ef564fb78f8181e8b7fc2180",
+    "deck_index": 1,
+    "time": "2026-11-30 12:47:26",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGr",
+    "aggregate_id": "b47c374c1f884b92a598032dd3776f84",
+    "deck_index": 0,
+    "time": "2026-11-30 10:02:53",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBG",
+    "aggregate_id": "f8537fbc7c2349648c69d98c127fadb0",
+    "deck_index": 1,
+    "time": "2026-11-30 09:08:20",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "Ru",
+    "aggregate_id": "76d5acb58ffd401b9033171f07a4edb2",
+    "deck_index": 1,
+    "time": "2026-11-30 05:56:38",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WG",
+    "aggregate_id": "6cd756b778b94d51b188cd4fc4a4141e",
+    "deck_index": 1,
+    "time": "2026-11-30 03:51:18",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BGw",
+    "aggregate_id": "54b4207f64684e17872b88445ad5a637",
+    "deck_index": 0,
+    "time": "2026-11-30 01:40:46",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGwbr",
+    "aggregate_id": "f979be8cc7dc4d338edbf6a8e1708c0c",
+    "deck_index": 1,
+    "time": "2026-11-29 23:41:29",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RG",
+    "aggregate_id": "e8ceaa14ce094b31b34ec076222f16e6",
+    "deck_index": 0,
+    "time": "2026-11-29 22:18:11",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGwbr",
+    "aggregate_id": "d041bbca68554318b05d3d1314d8ed8d",
+    "deck_index": 0,
+    "time": "2026-11-29 20:59:15",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WB",
+    "aggregate_id": "836707035467435d8f12f9d901769087",
+    "deck_index": 0,
+    "time": "2026-11-29 20:53:53",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "Gur",
+    "aggregate_id": "2c31181534c649659f4e863550377a41",
+    "deck_index": 0,
+    "time": "2026-11-29 16:26:39",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WU",
+    "aggregate_id": "e420cad8c19c46c49d33b11e5df61156",
+    "deck_index": 0,
+    "time": "2026-11-29 15:53:53",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WB",
+    "aggregate_id": "2d279910a4af48e99ddcd864ac362593",
+    "deck_index": 0,
+    "time": "2026-11-29 05:23:43",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WU",
+    "aggregate_id": "8c920152687449608396050e3cf3135e",
+    "deck_index": 0,
+    "time": "2026-11-28 22:23:11",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RG",
+    "aggregate_id": "ab21557550104a7db6364d900dfa8571",
+    "deck_index": 0,
+    "time": "2026-11-28 20:54:58",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UGbr",
+    "aggregate_id": "aac545fe6e364985a1e789427f46a40f",
+    "deck_index": 1,
+    "time": "2026-11-28 18:21:16",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
+  },
+  {
+   "row": {
+    "wins": 6,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WBG",
+    "aggregate_id": "052c33f256c74cb085fe1063100c93ed",
+    "deck_index": 1,
+    "time": "2026-11-28 03:49:21",
+    "has_draft": true
+   },
+   "format": "LimitedChampionshipQualifier_Draft2",
+   "tipo": "draft",
+   "first_seen": "2026-12-07T20:48:37.403Z"
   }
  ],
- "updated_at": "2026-12-07T20:38:35.424Z"
+ "updated_at": "2026-12-07T20:48:40.406Z"
 }
