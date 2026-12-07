@@ -1,5 +1,6 @@
-// Controlla su 17Lands i mazzi da 6-7 vittorie (4 nei Trad Sealed) e li aggiunge alla coda
-// data/trofei/<SET>.json. Il download delle liste di carte lo fa poi l'agent sul PC.
+// Controlla su 17Lands i mazzi vincenti (vittorie minime per modalità in config.json) e li
+// aggiunge alla coda, divisi tra eventi sealed e draft: data/trofei/<sealed|draft>/<SET>.json.
+// Il download delle liste di carte lo fa poi l'agent sul PC di casa.
 import fs from "node:fs";
 
 const config = JSON.parse(fs.readFileSync("config.json", "utf8"));
@@ -9,19 +10,23 @@ const HEADERS = {
   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) LimitedTracker/1.0",
   Referer: "https://www.17lands.com/trophy_decks",
 };
-const isBo3 = (format) => /^Trad|TradSealed$|TradDraft$/.test(format);
-const minBo1 = Number(config.trofei.vittorieMinime ?? 6);
-const minBo3 = Number(config.trofei.vittorieMinimeBo3 ?? 4);
-const eligible = (format, wins) => wins >= (isBo3(format) ? minBo3 : minBo1);
+const kind = (format) => (/draft/i.test(format) ? "draft" : "sealed");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const formats = Object.entries(config.trofei.formati);
 
 let failures = 0;
 for (const set of config.trofei.set) {
-  const file = `data/trofei/${set}.json`;
-  const saved = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : { entries: [] };
-  const known = new Set(saved.entries.map((e) => `${e.format}:${e.row.aggregate_id}:${e.row.deck_index ?? 0}`));
-  let added = 0;
-  for (const format of config.trofei.formati) {
+  const files = {};
+  const load = (k) => {
+    if (!files[k]) {
+      const file = `data/trofei/${k}/${set}.json`;
+      const saved = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : { entries: [] };
+      files[k] = { file, saved, known: new Set(saved.entries.map((e) => `${e.format}:${e.row.aggregate_id}:${e.row.deck_index ?? 0}`)), added: 0 };
+    }
+    return files[k];
+  };
+  for (const [format, minWins] of formats) {
+    const target = load(kind(format));
     try {
       const res = await fetch("https://www.17lands.com/api/trophies/", {
         method: "POST",
@@ -33,10 +38,10 @@ for (const set of config.trofei.set) {
       const body = await res.json();
       for (const row of Array.isArray(body.data) ? body.data : []) {
         const id = `${format}:${row.aggregate_id}:${row.deck_index ?? 0}`;
-        if (!row.aggregate_id || !eligible(format, row.wins) || known.has(id)) continue;
-        known.add(id);
-        saved.entries.push({ row, format, first_seen: new Date().toISOString() });
-        added++;
+        if (!row.aggregate_id || row.wins < minWins || target.known.has(id)) continue;
+        target.known.add(id);
+        target.saved.entries.push({ row, format, tipo: kind(format), first_seen: new Date().toISOString() });
+        target.added++;
       }
     } catch (e) {
       failures++;
@@ -44,8 +49,11 @@ for (const set of config.trofei.set) {
     }
     await sleep(3000); // una richiesta alla volta, con calma
   }
-  saved.updated_at = new Date().toISOString();
-  fs.writeFileSync(file, JSON.stringify(saved, null, 1));
-  console.log(`${set}: ${added} mazzi nuovi (totale ${saved.entries.length})`);
+  for (const [k, f] of Object.entries(files)) {
+    f.saved.updated_at = new Date().toISOString();
+    fs.mkdirSync(`data/trofei/${k}`, { recursive: true });
+    fs.writeFileSync(f.file, JSON.stringify(f.saved, null, 1));
+    console.log(`${set} ${k}: ${f.added} mazzi nuovi (totale ${f.saved.entries.length})`);
+  }
 }
 if (failures) console.log(`Richieste non riuscite: ${failures}`);
