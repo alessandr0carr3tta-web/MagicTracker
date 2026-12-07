@@ -13,6 +13,12 @@ const HEADERS = {
 const kind = (format) => (/draft/i.test(format) ? "draft" : "sealed");
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const formats = Object.entries(config.trofei.formati);
+// Arena Direct: tipo di box (play/collector) in base alle date dell'evento in config.json.
+const directEvents = config.trofei.arenaDirect?.eventi ?? [];
+const directType = (set, time) => {
+  const day = String(time ?? "").slice(0, 10);
+  return directEvents.find((e) => e.set === set && day >= e.dal && day <= e.al)?.tipo ?? null;
+};
 
 let failures = 0;
 for (const set of config.trofei.set) {
@@ -40,7 +46,8 @@ for (const set of config.trofei.set) {
         const id = `${format}:${row.aggregate_id}:${row.deck_index ?? 0}`;
         if (!row.aggregate_id || row.wins < minWins || target.known.has(id)) continue;
         target.known.add(id);
-        target.saved.entries.push({ row, format, tipo: kind(format), first_seen: new Date().toISOString() });
+        const extra = format === "ArenaDirect_Sealed" ? { arena_direct: directType(set, row.time) } : {};
+        target.saved.entries.push({ row, format, tipo: kind(format), ...extra, first_seen: new Date().toISOString() });
         target.added++;
       }
     } catch (e) {
@@ -48,6 +55,12 @@ for (const set of config.trofei.set) {
       console.log(`${set} ${format}: ${e.message}`);
     }
     await sleep(3000); // una richiesta alla volta, con calma
+  }
+  // Riassegna il tipo agli Arena Direct già salvati (es. dopo aver aggiunto un evento in config).
+  for (const f of Object.values(files)) {
+    for (const e of f.saved.entries) {
+      if (e.format === "ArenaDirect_Sealed" && !e.arena_direct) e.arena_direct = directType(set, e.row.time);
+    }
   }
   for (const [k, f] of Object.entries(files)) {
     f.saved.updated_at = new Date().toISOString();

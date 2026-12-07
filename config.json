@@ -13,9 +13,26 @@
       "QualifierPlayInTradSealed": 4,
       "Qualifier_D1_Sealed": 6,
       "Qualifier_D2_Sealed": 6,
-      "LimitedChampionshipQualifier_Draft1": 7,
+      "LimitedChampionshipQualifier_Draft1": 6,
       "LimitedChampionshipQualifier_Draft2": 5,
       "TradDraft": 3
+    },
+    "arenaDirect": {
+      "_istruzioni": "17Lands non distingue gli Arena Direct: il tipo (play/collector) si ricava dalle date dell'evento. Aggiungi qui ogni nuovo Arena Direct.",
+      "eventi": [
+        {
+          "set": "TRK",
+          "tipo": "collector",
+          "dal": "2026-11-13",
+          "al": "2026-11-23"
+        },
+        {
+          "set": "TRK",
+          "tipo": "play",
+          "dal": "2026-12-04",
+          "al": "2026-12-14"
+        }
+      ]
     }
   },
   "prezziBox": {
