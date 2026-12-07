@@ -1,5 +1,6 @@
 // Prova quali nomi di modalità riconosce 17Lands per un set (solo lettura, una richiesta ogni 2 s).
 const set = process.env.SONDA_SET || "TRK";
+console.log(`SONDA set ${set}`);
 const candidates = (process.env.SONDA_FORMATI || "").split(",").map((s) => s.trim()).filter(Boolean);
 const HEADERS = { Accept: "application/json", "Content-Type": "application/json", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) LimitedTracker/1.0", Referer: "https://www.17lands.com/trophy_decks" };
 for (const f of candidates) {

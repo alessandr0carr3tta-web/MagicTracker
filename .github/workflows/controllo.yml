@@ -13,6 +13,10 @@ on:
         description: "Solo test: nomi di modalità 17Lands da provare, separati da virgola"
         type: string
         default: ""
+      sonda_set:
+        description: "Solo test: set da provare"
+        type: string
+        default: "TRK"
 
 permissions:
   contents: write
@@ -34,6 +38,7 @@ jobs:
         if: ${{ inputs.sonda_formati != '' }}
         env:
           SONDA_FORMATI: ${{ inputs.sonda_formati }}
+          SONDA_SET: ${{ inputs.sonda_set }}
         run: node scripts/sonda.mjs
       - name: Mazzi trofeo 17Lands
         if: ${{ inputs.sonda_formati == '' }}
