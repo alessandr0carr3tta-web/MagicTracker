@@ -10479,7 +10479,23 @@
    "format": "Sealed",
    "tipo": "sealed",
    "first_seen": "2026-12-08T16:30:15.364Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RGb",
+    "aggregate_id": "bfe798add96247538ca6aad4b39d6a9e",
+    "deck_index": 0,
+    "time": "2026-12-08 17:39:08",
+    "has_draft": false
+   },
+   "format": "Sealed",
+   "tipo": "sealed",
+   "first_seen": "2026-12-08T18:10:26.583Z"
   }
  ],
- "updated_at": "2026-12-08T16:30:46.915Z"
+ "updated_at": "2026-12-08T18:10:57.157Z"
 }
