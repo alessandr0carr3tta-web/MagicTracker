@@ -10100,7 +10100,88 @@
    "format": "Sealed",
    "tipo": "sealed",
    "first_seen": "2026-12-08T05:27:10.207Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WRGu",
+    "aggregate_id": "0c2b862b61fd4a81a57922897bbc8c96",
+    "deck_index": 0,
+    "time": "2026-12-08 05:35:36",
+    "has_draft": false
+   },
+   "format": "ArenaDirect_Sealed",
+   "tipo": "sealed",
+   "arena_direct": "play",
+   "first_seen": "2026-12-08T07:46:46.625Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BR",
+    "aggregate_id": "5532f2140d0c4f269cd60e26db62bb8b",
+    "deck_index": 0,
+    "time": "2026-12-08 07:13:45",
+    "has_draft": false
+   },
+   "format": "Sealed",
+   "tipo": "sealed",
+   "first_seen": "2026-12-08T07:46:49.758Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WR",
+    "aggregate_id": "7938edee809b4ed7831a49b972faca81",
+    "deck_index": 0,
+    "time": "2026-12-08 06:28:05",
+    "has_draft": false
+   },
+   "format": "Sealed",
+   "tipo": "sealed",
+   "first_seen": "2026-12-08T07:46:49.758Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WGr",
+    "aggregate_id": "d64c28f711b544618767389808766305",
+    "deck_index": 0,
+    "time": "2026-12-08 06:18:19",
+    "has_draft": false
+   },
+   "format": "Sealed",
+   "tipo": "sealed",
+   "first_seen": "2026-12-08T07:46:49.758Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BGwu",
+    "aggregate_id": "77d90ac216a14f72a1b60c3ae8877be7",
+    "deck_index": 1,
+    "time": "2026-12-08 05:29:35",
+    "has_draft": false
+   },
+   "format": "Sealed",
+   "tipo": "sealed",
+   "first_seen": "2026-12-08T07:46:49.758Z"
   }
  ],
- "updated_at": "2026-12-08T05:27:41.749Z"
+ "updated_at": "2026-12-08T07:47:21.528Z"
 }
