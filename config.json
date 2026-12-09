@@ -1,9 +1,11 @@
 {
   "trofei": {
-    "_istruzioni": "set = codici espansione (es. TRK). formati = modalità 17Lands → vittorie minime. 17Lands elenca solo i run arrivati al massimo delle vittorie. I mazzi vengono salvati divisi in data/trofei/sealed e data/trofei/draft.",
+    "_istruzioni": "Le espansioni da controllare le sceglie lo script da solo (data/trofei/stato.json): attive = trofei negli ultimi giorniAttiva giorni, controllate a ogni giro; le altre dell'elenco 17Lands una volta al giorno. Si salvano solo i trofei degli ultimi giorniSalva giorni. «set» serve solo come punto di partenza. formati = modalità 17Lands → vittorie minime. I mazzi vengono salvati divisi in data/trofei/sealed e data/trofei/draft.",
     "set": [
       "TRK"
     ],
+    "giorniAttiva": 14,
+    "giorniSalva": 21,
     "formati": {
       "ArenaDirect_Sealed": 6,
       "Sealed": 7,
