@@ -10953,7 +10953,24 @@
    "tipo": "sealed",
    "arena_direct": "play",
    "first_seen": "2026-12-09T17:51:34.522Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BR",
+    "aggregate_id": "de2f00531a974a57b6e0a52a6efb0ccb",
+    "deck_index": 0,
+    "time": "2026-12-09 18:11:12",
+    "has_draft": false
+   },
+   "format": "ArenaDirect_Sealed",
+   "tipo": "sealed",
+   "arena_direct": "play",
+   "first_seen": "2026-12-09T19:29:41.494Z"
   }
  ],
- "updated_at": "2026-12-09T17:52:10.104Z"
+ "updated_at": "2026-12-09T19:30:17.459Z"
 }
