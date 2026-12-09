@@ -1,0 +1,1 @@
+import{h as e}from"./mtg-lands.functions-CcP7V6IP.js";var t=e({type:`function`});export{t};

@@ -1,0 +1,1 @@
+export{t as supabaseAdmin}from"./supabase-client-C5zgC2VH.js";
