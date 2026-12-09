@@ -1,0 +1,1 @@
+import{g as e}from"./mtg-lands.functions-BOCtYBix.js";var t=e({type:`function`});export{t};
