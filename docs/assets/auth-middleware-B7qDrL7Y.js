@@ -1,0 +1,1 @@
+import{g as e}from"./mtg-lands.functions-Cm8nxGcR.js";var t=e({type:`function`});export{t};

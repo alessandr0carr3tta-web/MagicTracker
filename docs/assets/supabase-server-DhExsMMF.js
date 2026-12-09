@@ -1,1 +1,0 @@
-export{t as supabaseAdmin}from"./supabase-client-BoEBxMoN.js";

@@ -1,0 +1,1 @@
+import{i as e}from"./mtga-events-D-IAE1cS.js";import{s as t}from"./parse-C5soYyvJ.js";function n(n,r,i){let a=e(n,i),o=(r??``).trim().toUpperCase();if(a)return o?`${a.label} ${o}`:a.label;let s=(n??``).trim();return s?t(s):o?`Draft ${o}`:`Draft`}function r(t,n){return e(t,n)?.label??null}export{r as n,n as t};
