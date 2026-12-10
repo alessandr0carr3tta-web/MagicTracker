@@ -2,12 +2,12 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2026-12-10T04:01:14.950Z",
-   "ultimo_trofeo": "2026-12-10T03:57:48.000Z",
-   "nuovi_7_giorni": 1632
+   "ultimo_controllo": "2026-12-10T06:07:40.973Z",
+   "ultimo_trofeo": "2026-12-10T05:57:29.000Z",
+   "nuovi_7_giorni": 1644
   },
   "FRA": {
-   "ultimo_controllo": "2026-12-10T04:01:49.117Z",
+   "ultimo_controllo": "2026-12-10T06:08:16.221Z",
    "ultimo_trofeo": "2026-12-01T18:51:54.000Z",
    "attiva": true,
    "nuovi_7_giorni": 100
@@ -217,16 +217,16 @@
    "nuovi_7_giorni": 0
   },
   "SIR": {
-   "ultimo_controllo": "2026-12-10T04:02:23.058Z",
+   "ultimo_controllo": "2026-12-10T06:08:51.060Z",
    "ultimo_trofeo": "2026-12-01T18:01:51.000Z",
    "attiva": true,
    "nuovi_7_giorni": 100
   },
   "ONE": {
-   "ultimo_controllo": "2026-12-10T04:02:56.994Z",
-   "ultimo_trofeo": "2026-12-10T03:51:16.000Z",
+   "ultimo_controllo": "2026-12-10T06:09:26.203Z",
+   "ultimo_trofeo": "2026-12-10T06:02:19.000Z",
    "attiva": true,
-   "nuovi_7_giorni": 86
+   "nuovi_7_giorni": 97
   },
   "Y23ONE": {
    "ultimo_controllo": "2026-12-10T02:13:53.235Z",
@@ -279,9 +279,42 @@
    "ultimo_controllo": "2026-12-10T04:06:20.983Z",
    "attiva": false,
    "nuovi_7_giorni": 0
+  },
+  "VOW": {
+   "ultimo_controllo": "2026-12-10T06:10:01.637Z",
+   "ultimo_trofeo": "2026-10-27T19:52:16.000Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
+  },
+  "RAVM": {
+   "ultimo_controllo": "2026-12-10T06:10:36.453Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
+  },
+  "MID": {
+   "ultimo_controllo": "2026-12-10T06:11:11.480Z",
+   "ultimo_trofeo": "2026-11-03T16:37:14.000Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
+  },
+  "AFR": {
+   "ultimo_controllo": "2026-12-10T06:11:46.389Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
+  },
+  "STX": {
+   "ultimo_controllo": "2026-12-10T06:12:21.398Z",
+   "ultimo_trofeo": "2026-06-04T03:47:15.000Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
+  },
+  "CORE": {
+   "ultimo_controllo": "2026-12-10T06:12:56.417Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
   }
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2026-12-10T04:06:20.986Z"
+ "aggiornato": "2026-12-10T06:12:56.421Z"
 }
