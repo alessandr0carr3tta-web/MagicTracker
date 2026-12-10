@@ -2,12 +2,12 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2026-12-10T18:47:21.157Z",
-   "ultimo_trofeo": "2026-12-10T18:46:33.000Z",
-   "nuovi_7_giorni": 1740
+   "ultimo_controllo": "2026-12-10T20:44:41.733Z",
+   "ultimo_trofeo": "2026-12-10T20:37:59.000Z",
+   "nuovi_7_giorni": 1773
   },
   "FRA": {
-   "ultimo_controllo": "2026-12-10T18:47:56.682Z",
+   "ultimo_controllo": "2026-12-10T20:45:16.684Z",
    "ultimo_trofeo": "2026-12-01T18:51:54.000Z",
    "attiva": true,
    "nuovi_7_giorni": 100
@@ -183,50 +183,50 @@
    "nuovi_7_giorni": 0
   },
   "Y24LCI": {
-   "ultimo_controllo": "2026-12-09T23:31:31.184Z",
+   "ultimo_controllo": "2026-12-10T20:47:36.707Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "WOE": {
-   "ultimo_controllo": "2026-12-09T23:32:06.819Z",
+   "ultimo_controllo": "2026-12-10T20:48:11.750Z",
    "ultimo_trofeo": "2025-09-23T17:11:26.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "Y24WOE": {
-   "ultimo_controllo": "2026-12-09T23:32:42.322Z",
+   "ultimo_controllo": "2026-12-10T20:48:46.696Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "LTR": {
-   "ultimo_controllo": "2026-12-09T23:33:17.736Z",
+   "ultimo_controllo": "2026-12-10T20:49:21.648Z",
    "ultimo_trofeo": "2026-09-11T00:47:48.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "MOM": {
-   "ultimo_controllo": "2026-12-09T23:33:53.309Z",
+   "ultimo_controllo": "2026-12-10T20:49:56.702Z",
    "ultimo_trofeo": "2026-09-28T21:23:48.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "MAT": {
-   "ultimo_controllo": "2026-12-09T23:34:28.725Z",
+   "ultimo_controllo": "2026-12-10T20:50:30.022Z",
    "ultimo_trofeo": "2026-03-24T18:29:18.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "SIR": {
-   "ultimo_controllo": "2026-12-10T18:48:32.613Z",
+   "ultimo_controllo": "2026-12-10T20:45:51.655Z",
    "ultimo_trofeo": "2026-12-01T18:01:51.000Z",
    "attiva": true,
    "nuovi_7_giorni": 100
   },
   "ONE": {
-   "ultimo_controllo": "2026-12-10T18:49:08.132Z",
-   "ultimo_trofeo": "2026-12-10T18:09:14.000Z",
+   "ultimo_controllo": "2026-12-10T20:46:26.490Z",
+   "ultimo_trofeo": "2026-12-10T20:13:06.000Z",
    "attiva": true,
-   "nuovi_7_giorni": 119
+   "nuovi_7_giorni": 125
   },
   "Y23ONE": {
    "ultimo_controllo": "2026-12-10T02:13:53.235Z",
@@ -314,7 +314,7 @@
    "nuovi_7_giorni": 0
   },
   "KHM": {
-   "ultimo_controllo": "2026-12-10T18:49:43.342Z",
+   "ultimo_controllo": "2026-12-10T20:47:01.357Z",
    "ultimo_trofeo": "2026-12-08T18:51:19.000Z",
    "attiva": true,
    "nuovi_7_giorni": 100
@@ -354,5 +354,5 @@
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2026-12-10T18:53:15.787Z"
+ "aggiornato": "2026-12-10T20:50:30.027Z"
 }
