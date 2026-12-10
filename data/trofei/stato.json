@@ -2,12 +2,12 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2026-12-10T20:44:41.733Z",
-   "ultimo_trofeo": "2026-12-10T20:37:59.000Z",
-   "nuovi_7_giorni": 1773
+   "ultimo_controllo": "2026-12-10T22:39:52.130Z",
+   "ultimo_trofeo": "2026-12-10T22:34:59.000Z",
+   "nuovi_7_giorni": 1792
   },
   "FRA": {
-   "ultimo_controllo": "2026-12-10T20:45:16.684Z",
+   "ultimo_controllo": "2026-12-10T22:40:27.225Z",
    "ultimo_trofeo": "2026-12-01T18:51:54.000Z",
    "attiva": true,
    "nuovi_7_giorni": 100
@@ -217,34 +217,34 @@
    "nuovi_7_giorni": 0
   },
   "SIR": {
-   "ultimo_controllo": "2026-12-10T20:45:51.655Z",
+   "ultimo_controllo": "2026-12-10T22:41:02.028Z",
    "ultimo_trofeo": "2026-12-01T18:01:51.000Z",
    "attiva": true,
    "nuovi_7_giorni": 100
   },
   "ONE": {
-   "ultimo_controllo": "2026-12-10T20:46:26.490Z",
-   "ultimo_trofeo": "2026-12-10T20:13:06.000Z",
+   "ultimo_controllo": "2026-12-10T22:41:37.102Z",
+   "ultimo_trofeo": "2026-12-10T22:31:54.000Z",
    "attiva": true,
-   "nuovi_7_giorni": 125
+   "nuovi_7_giorni": 129
   },
   "Y23ONE": {
-   "ultimo_controllo": "2026-12-10T02:13:53.235Z",
+   "ultimo_controllo": "2026-12-10T22:42:47.926Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "BRO": {
-   "ultimo_controllo": "2026-12-10T02:14:26.668Z",
+   "ultimo_controllo": "2026-12-10T22:43:23.084Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "Y23BRO": {
-   "ultimo_controllo": "2026-12-10T02:15:00.089Z",
+   "ultimo_controllo": "2026-12-10T22:43:58.362Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "DMU": {
-   "ultimo_controllo": "2026-12-10T02:15:33.732Z",
+   "ultimo_controllo": "2026-12-10T22:44:34.240Z",
    "ultimo_trofeo": "2026-09-22T17:38:09.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
@@ -314,7 +314,7 @@
    "nuovi_7_giorni": 0
   },
   "KHM": {
-   "ultimo_controllo": "2026-12-10T20:47:01.357Z",
+   "ultimo_controllo": "2026-12-10T22:42:12.389Z",
    "ultimo_trofeo": "2026-12-08T18:51:19.000Z",
    "attiva": true,
    "nuovi_7_giorni": 100
@@ -350,9 +350,20 @@
   "THB": {
    "ultimo_controllo": "2026-12-10T11:07:07.071Z",
    "nuovi_7_giorni": 0
+  },
+  "ELD": {
+   "ultimo_controllo": "2026-12-10T22:45:09.706Z",
+   "ultimo_trofeo": "2025-08-13T14:54:17.000Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
+  },
+  "M20": {
+   "ultimo_controllo": "2026-12-10T22:45:43.576Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
   }
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2026-12-10T20:50:30.027Z"
+ "aggiornato": "2026-12-10T22:45:43.582Z"
 }
