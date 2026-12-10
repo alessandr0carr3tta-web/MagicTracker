@@ -2,12 +2,12 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2026-12-10T02:11:38.806Z",
-   "ultimo_trofeo": "2026-12-10T02:06:58.000Z",
-   "nuovi_7_giorni": 1604
+   "ultimo_controllo": "2026-12-10T04:01:14.950Z",
+   "ultimo_trofeo": "2026-12-10T03:57:48.000Z",
+   "nuovi_7_giorni": 1632
   },
   "FRA": {
-   "ultimo_controllo": "2026-12-10T02:12:12.594Z",
+   "ultimo_controllo": "2026-12-10T04:01:49.117Z",
    "ultimo_trofeo": "2026-12-01T18:51:54.000Z",
    "attiva": true,
    "nuovi_7_giorni": 100
@@ -217,16 +217,16 @@
    "nuovi_7_giorni": 0
   },
   "SIR": {
-   "ultimo_controllo": "2026-12-10T02:12:46.202Z",
+   "ultimo_controllo": "2026-12-10T04:02:23.058Z",
    "ultimo_trofeo": "2026-12-01T18:01:51.000Z",
    "attiva": true,
    "nuovi_7_giorni": 100
   },
   "ONE": {
-   "ultimo_controllo": "2026-12-10T02:13:19.667Z",
-   "ultimo_trofeo": "2026-12-10T02:11:20.000Z",
+   "ultimo_controllo": "2026-12-10T04:02:56.994Z",
+   "ultimo_trofeo": "2026-12-10T03:51:16.000Z",
    "attiva": true,
-   "nuovi_7_giorni": 80
+   "nuovi_7_giorni": 86
   },
   "Y23ONE": {
    "ultimo_controllo": "2026-12-10T02:13:53.235Z",
@@ -248,9 +248,40 @@
    "ultimo_trofeo": "2026-09-22T17:38:09.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
+  },
+  "Y23DMU": {
+   "ultimo_controllo": "2026-12-10T04:03:31.075Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
+  },
+  "HBG": {
+   "ultimo_controllo": "2026-12-10T04:04:05.317Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
+  },
+  "SNC": {
+   "ultimo_controllo": "2026-12-10T04:04:39.173Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
+  },
+  "Y22SNC": {
+   "ultimo_controllo": "2026-12-10T04:05:13.189Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
+  },
+  "NEO": {
+   "ultimo_controllo": "2026-12-10T04:05:47.116Z",
+   "ultimo_trofeo": "2026-04-22T04:13:00.000Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
+  },
+  "DBL": {
+   "ultimo_controllo": "2026-12-10T04:06:20.983Z",
+   "attiva": false,
+   "nuovi_7_giorni": 0
   }
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2026-12-10T02:15:33.736Z"
+ "aggiornato": "2026-12-10T04:06:20.986Z"
 }
