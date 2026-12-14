@@ -5167,7 +5167,87 @@
    "format": "PremierDraft",
    "tipo": "draft",
    "first_seen": "2026-12-14T17:01:05.589Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Diamond-1",
+    "end_rank": "Mythic-1",
+    "colors": "WR",
+    "aggregate_id": "9889ea002eb94242af36ba08dd183b36",
+    "deck_index": 0,
+    "time": "2026-12-14 18:37:08",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-14T18:47:31.402Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": "Platinum-4",
+    "end_rank": "Platinum-3",
+    "colors": "BG",
+    "aggregate_id": "96665cc396864993a318a1a887d87a52",
+    "deck_index": 0,
+    "time": "2026-12-14 18:20:19",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-14T18:47:31.402Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": "Mythic-1",
+    "end_rank": "Mythic-1",
+    "colors": "RG",
+    "aggregate_id": "3fdd44749cb84938b5f4eed2f0e346f8",
+    "deck_index": 0,
+    "time": "2026-12-14 17:48:33",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-14T18:47:31.402Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Mythic-1",
+    "end_rank": "Mythic-1",
+    "colors": "WBGur",
+    "aggregate_id": "e23c9bf1b48a486e978be8556dd4781f",
+    "deck_index": 0,
+    "time": "2026-12-14 17:03:34",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-14T18:47:31.402Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Platinum-3",
+    "end_rank": "Platinum-2",
+    "colors": "WG",
+    "aggregate_id": "301d6edbe4d949c584c74f175ad83b91",
+    "deck_index": 0,
+    "time": "2026-12-14 17:01:29",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-14T18:47:31.402Z"
   }
  ],
- "updated_at": "2026-12-14T17:01:30.338Z"
+ "updated_at": "2026-12-14T18:47:56.689Z"
 }
