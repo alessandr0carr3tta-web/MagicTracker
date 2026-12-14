@@ -5151,7 +5151,23 @@
    "format": "PremierDraft",
    "tipo": "draft",
    "first_seen": "2026-12-14T15:20:50.404Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": "Mythic-1",
+    "end_rank": "Mythic-1",
+    "colors": "WR",
+    "aggregate_id": "99558b16fa5344f29a25c519f2a4f671",
+    "deck_index": 1,
+    "time": "2026-12-14 16:16:25",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-14T17:01:05.589Z"
   }
  ],
- "updated_at": "2026-12-14T15:21:15.872Z"
+ "updated_at": "2026-12-14T17:01:30.338Z"
 }
