@@ -36175,7 +36175,87 @@
    "format": "TradDraft",
    "tipo": "draft",
    "first_seen": "2026-12-16T13:23:26.164Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Diamond-3",
+    "end_rank": "Diamond-2",
+    "colors": "BR",
+    "aggregate_id": "1ae3ae6b78994e2b80044a31f6afcd05",
+    "deck_index": 1,
+    "time": "2026-12-16 13:59:53",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T14:15:34.408Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": "Mythic-1",
+    "end_rank": "Mythic-1",
+    "colors": "BR",
+    "aggregate_id": "70b930a5da654b24a612edf850e4740b",
+    "deck_index": 0,
+    "time": "2026-12-16 13:52:48",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T14:15:34.408Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": "Mythic-1",
+    "end_rank": "Mythic-1",
+    "colors": "RG",
+    "aggregate_id": "295154f3ab084a34854ca50752bd902c",
+    "deck_index": 0,
+    "time": "2026-12-16 13:37:16",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T14:15:34.408Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": "Diamond-1",
+    "end_rank": "Mythic-1",
+    "colors": "WB",
+    "aggregate_id": "1ab495e64df74e6caff13786afe86fe0",
+    "deck_index": 0,
+    "time": "2026-12-16 13:26:31",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T14:15:34.408Z"
+  },
+  {
+   "row": {
+    "wins": 3,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBGwr",
+    "aggregate_id": "a81cdf9c6e8b444f8ce6a3e40f005872",
+    "deck_index": 0,
+    "time": "2026-12-16 13:35:29",
+    "has_draft": true
+   },
+   "format": "TradDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T14:15:56.469Z"
   }
  ],
- "updated_at": "2026-12-16T13:23:29.166Z"
+ "updated_at": "2026-12-16T14:15:59.473Z"
 }
