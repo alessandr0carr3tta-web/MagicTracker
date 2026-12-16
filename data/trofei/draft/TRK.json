@@ -36463,7 +36463,199 @@
    "format": "TradDraft",
    "tipo": "draft",
    "first_seen": "2026-12-16T15:58:24.805Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": "Platinum-2",
+    "end_rank": "Platinum-1",
+    "colors": "BR",
+    "aggregate_id": "b322e3efbb6e4245aea062780a1a2481",
+    "deck_index": 0,
+    "time": "2026-12-16 16:58:15",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T17:01:44.804Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": "Platinum-4",
+    "end_rank": "Platinum-3",
+    "colors": "BGwu",
+    "aggregate_id": "cdbc5001bac1450e845e0546400b6381",
+    "deck_index": 1,
+    "time": "2026-12-16 16:52:04",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T17:01:44.805Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Gold-2",
+    "end_rank": "Platinum-4",
+    "colors": "RG",
+    "aggregate_id": "592e8f5e96cd4bbb8472bfc24bd9114f",
+    "deck_index": 0,
+    "time": "2026-12-16 16:41:39",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T17:01:44.805Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Platinum-2",
+    "end_rank": "Platinum-1",
+    "colors": "BG",
+    "aggregate_id": "c62821c4d3834b3cb05366e7f14f2e1d",
+    "deck_index": 3,
+    "time": "2026-12-16 16:37:58",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T17:01:44.805Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Silver-1",
+    "end_rank": "Gold-3",
+    "colors": "UBGw",
+    "aggregate_id": "3418af1021c24e5a8c5c3bdbed317d36",
+    "deck_index": 2,
+    "time": "2026-12-16 16:18:24",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T17:01:44.805Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Silver-4",
+    "end_rank": "Silver-2",
+    "colors": "UR",
+    "aggregate_id": "1fb37de8523545e2aa59dd10715de6fb",
+    "deck_index": 0,
+    "time": "2026-12-16 16:11:22",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T17:01:44.805Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Platinum-2",
+    "end_rank": "Platinum-1",
+    "colors": "UGbr",
+    "aggregate_id": "d92b20738c1c4cb3aa78b108b5c92d45",
+    "deck_index": 0,
+    "time": "2026-12-16 16:02:46",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T17:01:44.805Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": "Platinum-4",
+    "end_rank": "Platinum-3",
+    "colors": "WB",
+    "aggregate_id": "11b0e334fe6843aab0462d414e6fbd32",
+    "deck_index": 0,
+    "time": "2026-12-16 16:01:10",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T17:01:44.805Z"
+  },
+  {
+   "row": {
+    "wins": 3,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WRubg",
+    "aggregate_id": "bebbd9191158422e95e3fce3872ed34a",
+    "deck_index": 0,
+    "time": "2026-12-16 16:59:19",
+    "has_draft": true
+   },
+   "format": "TradDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T17:02:07.338Z"
+  },
+  {
+   "row": {
+    "wins": 3,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WG",
+    "aggregate_id": "385a3c0818cd4f0eaa8dbf3f5844c352",
+    "deck_index": 0,
+    "time": "2026-12-16 16:55:44",
+    "has_draft": true
+   },
+   "format": "TradDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T17:02:07.338Z"
+  },
+  {
+   "row": {
+    "wins": 3,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RG",
+    "aggregate_id": "84402db2b18b4ab1b595a17f00418076",
+    "deck_index": 0,
+    "time": "2026-12-16 16:55:15",
+    "has_draft": true
+   },
+   "format": "TradDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T17:02:07.338Z"
+  },
+  {
+   "row": {
+    "wins": 3,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BGw",
+    "aggregate_id": "03c50740b88d4aa68f6c734824b0fefc",
+    "deck_index": 0,
+    "time": "2026-12-16 16:36:00",
+    "has_draft": true
+   },
+   "format": "TradDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T17:02:07.338Z"
   }
  ],
- "updated_at": "2026-12-16T15:58:27.809Z"
+ "updated_at": "2026-12-16T17:02:10.340Z"
 }
