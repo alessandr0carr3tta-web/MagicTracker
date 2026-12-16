@@ -831,7 +831,23 @@
    "format": "PremierDraft",
    "tipo": "draft",
    "first_seen": "2026-12-16T11:09:10.062Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": "Bronze-3",
+    "end_rank": "Silver-4",
+    "colors": "WR",
+    "aggregate_id": "13ff5f1914aa4e48b1d3549c5d3c9330",
+    "deck_index": 0,
+    "time": "2026-12-16 11:40:50",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-16T12:02:23.857Z"
   }
  ],
- "updated_at": "2026-12-16T11:09:34.967Z"
+ "updated_at": "2026-12-16T12:02:48.235Z"
 }
