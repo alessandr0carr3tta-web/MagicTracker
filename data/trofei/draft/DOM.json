@@ -1823,7 +1823,23 @@
    "format": "PremierDraft",
    "tipo": "draft",
    "first_seen": "2026-12-17T15:05:15.183Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Platinum-4",
+    "end_rank": "Platinum-3",
+    "colors": "UBg",
+    "aggregate_id": "69e66cfefa46460aab8033020a752e11",
+    "deck_index": 0,
+    "time": "2026-12-17 15:31:23",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-17T16:00:02.519Z"
   }
  ],
- "updated_at": "2026-12-17T15:05:40.592Z"
+ "updated_at": "2026-12-17T16:00:27.959Z"
 }
