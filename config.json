@@ -1,45 +1,55 @@
 {
-  "trofei": {
-    "_istruzioni": "Le espansioni da controllare le sceglie lo script da solo (data/trofei/stato.json): attive = trofei negli ultimi giorniAttiva giorni, controllate a ogni giro; le altre dell'elenco 17Lands una volta al giorno. Si salvano solo i trofei degli ultimi giorniSalva giorni. «set» serve solo come punto di partenza. formati = modalità 17Lands → vittorie minime. I mazzi vengono salvati divisi in data/trofei/sealed e data/trofei/draft.",
-    "set": [
-      "TRK"
-    ],
-    "giorniAttiva": 14,
-    "giorniSalva": 21,
-    "formati": {
-      "ArenaDirect_Sealed": 6,
-      "Sealed": 7,
-      "TradSealed": 4,
-      "PremierDraft": 7,
-      "QualifierPlayInSealed": 6,
-      "QualifierPlayInTradSealed": 4,
-      "Qualifier_D1_Sealed": 6,
-      "Qualifier_D2_Sealed": 6,
-      "LimitedChampionshipQualifier_Draft1": 6,
-      "LimitedChampionshipQualifier_Draft2": 5,
-      "TradDraft": 3
-    },
-    "arenaDirect": {
-      "_istruzioni": "17Lands non distingue gli Arena Direct: il tipo (play/collector) si ricava dalle date dell'evento. Aggiungi qui ogni nuovo Arena Direct.",
-      "eventi": [
-        {
-          "set": "TRK",
-          "tipo": "collector",
-          "dal": "2026-11-13",
-          "al": "2026-11-23"
-        },
-        {
-          "set": "TRK",
-          "tipo": "play",
-          "dal": "2026-12-04",
-          "al": "2026-12-14"
-        }
-      ]
-    }
+ "trofei": {
+  "_istruzioni": "Le espansioni da controllare le sceglie lo script da solo (data/trofei/stato.json): attive = trofei negli ultimi giorniAttiva giorni, controllate a ogni giro; le altre dell'elenco 17Lands una volta al giorno. Si salvano solo i trofei degli ultimi giorniSalva giorni. «set» serve solo come punto di partenza. formati = modalità 17Lands → vittorie minime. I mazzi vengono salvati divisi in data/trofei/sealed e data/trofei/draft. Calendario: lo script legge da solo il calendario eventi ufficiale di MTG Arena (annunci e pagine «event schedule» su magic.wizards.com); per ogni espansione con un evento Limited che parte entro giorniAnticipo giorni (o in corso, fino a giorniDopo giorni dopo la fine) scarica subito TUTTI i trofei disponibili su 17Lands, anche vecchi. In «calendario» puoi aggiungere eventi a mano: {set, evento, dal, al}. In «nomiEspansioni» puoi associare un nome evento a un codice se non viene riconosciuto.",
+  "set": [
+   "TRK"
+  ],
+  "giorniAttiva": 14,
+  "giorniSalva": 21,
+  "formati": {
+   "ArenaDirect_Sealed": 6,
+   "Sealed": 7,
+   "TradSealed": 4,
+   "PremierDraft": 7,
+   "QualifierPlayInSealed": 6,
+   "QualifierPlayInTradSealed": 4,
+   "Qualifier_D1_Sealed": 6,
+   "Qualifier_D2_Sealed": 6,
+   "LimitedChampionshipQualifier_Draft1": 6,
+   "LimitedChampionshipQualifier_Draft2": 5,
+   "TradDraft": 3
   },
-  "prezziBox": {
-    "attivo": true,
-    "giornoSettimana": 5,
-    "box": []
-  }
+  "arenaDirect": {
+   "_istruzioni": "17Lands non distingue gli Arena Direct: il tipo (play/collector) si ricava dalle date dell'evento. Aggiungi qui ogni nuovo Arena Direct.",
+   "eventi": [
+    {
+     "set": "TRK",
+     "tipo": "collector",
+     "dal": "2026-11-13",
+     "al": "2026-11-23"
+    },
+    {
+     "set": "TRK",
+     "tipo": "play",
+     "dal": "2026-12-04",
+     "al": "2026-12-14"
+    },
+    {
+     "set": "ECL",
+     "tipo": "play",
+     "dal": "2026-12-18",
+     "al": "2026-12-20"
+    }
+   ]
+  },
+  "giorniAnticipo": 7,
+  "giorniDopo": 2,
+  "calendario": [],
+  "nomiEspansioni": {}
+ },
+ "prezziBox": {
+  "attivo": true,
+  "giornoSettimana": 5,
+  "box": []
+ }
 }

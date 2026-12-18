@@ -1,6 +1,10 @@
 name: Controllo mazzi trofeo e prezzi box
 
 on:
+  # Un giro subito quando cambio script o configurazione (i commit del bot toccano solo data/).
+  push:
+    branches: [main]
+    paths: ["scripts/**", "config.json"]
   schedule:
     - cron: "23 * * * *" # ogni ora
   workflow_dispatch:
