@@ -2,9 +2,10 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2026-12-18T15:56:10.718Z",
-   "ultimo_trofeo": "2026-12-18T15:48:32.000Z",
-   "nuovi_7_giorni": 1533
+   "ultimo_controllo": "2026-12-18T16:49:14.709Z",
+   "ultimo_trofeo": "2026-12-18T16:48:23.000Z",
+   "nuovi_7_giorni": 1523,
+   "preparazione": "2026-12-18T16:49:14.709Z"
   },
   "FRA": {
    "ultimo_controllo": "2026-12-18T10:07:33.972Z",
@@ -49,10 +50,11 @@
    "nuovi_7_giorni": 0
   },
   "ECL": {
-   "ultimo_controllo": "2026-12-18T10:08:10.566Z",
+   "ultimo_controllo": "2026-12-18T16:49:49.457Z",
    "ultimo_trofeo": "2026-03-05T20:33:39.000Z",
-   "attiva": false,
-   "nuovi_7_giorni": 0
+   "attiva": true,
+   "nuovi_7_giorni": 0,
+   "preparazione": "2026-12-18T16:49:49.457Z"
   },
   "Y26ECL": {
    "ultimo_controllo": "2026-12-18T10:08:45.707Z",
@@ -188,10 +190,11 @@
    "nuovi_7_giorni": 0
   },
   "WOE": {
-   "ultimo_controllo": "2026-12-18T03:07:08.227Z",
+   "ultimo_controllo": "2026-12-18T16:50:22.986Z",
    "ultimo_trofeo": "2025-09-23T17:11:26.000Z",
-   "attiva": false,
-   "nuovi_7_giorni": 0
+   "attiva": true,
+   "nuovi_7_giorni": 0,
+   "preparazione": "2026-12-18T16:50:22.986Z"
   },
   "Y24WOE": {
    "ultimo_controllo": "2026-12-18T03:07:42.968Z",
@@ -223,10 +226,10 @@
    "nuovi_7_giorni": 0
   },
   "ONE": {
-   "ultimo_controllo": "2026-12-18T15:56:44.427Z",
+   "ultimo_controllo": "2026-12-18T16:50:56.579Z",
    "ultimo_trofeo": "2026-12-15T16:43:06.000Z",
    "attiva": true,
-   "nuovi_7_giorni": 204
+   "nuovi_7_giorni": 199
   },
   "Y23ONE": {
    "ultimo_controllo": "2026-12-18T04:09:14.260Z",
@@ -314,7 +317,7 @@
    "nuovi_7_giorni": 0
   },
   "KHM": {
-   "ultimo_controllo": "2026-12-18T15:57:17.912Z",
+   "ultimo_controllo": "2026-12-18T16:51:30.170Z",
    "ultimo_trofeo": "2026-12-08T18:51:19.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0
@@ -376,10 +379,11 @@
    "nuovi_7_giorni": 0
   },
   "DOM": {
-   "ultimo_controllo": "2026-12-18T15:57:51.501Z",
+   "ultimo_controllo": "2026-12-18T16:52:03.665Z",
    "attiva": true,
-   "nuovi_7_giorni": 189,
-   "ultimo_trofeo": "2026-12-18T15:55:04.000Z"
+   "nuovi_7_giorni": 190,
+   "ultimo_trofeo": "2026-12-18T16:33:01.000Z",
+   "preparazione": "2026-12-18T16:52:03.665Z"
   },
   "RIX": {
    "ultimo_controllo": "2026-12-17T21:59:06.147Z",
@@ -411,5 +415,349 @@
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2026-12-18T16:01:14.110Z"
+ "aggiornato": "2026-12-18T16:52:03.677Z",
+ "calendario": [
+  {
+   "set": "FRA",
+   "evento": "Reality Fracture",
+   "sezione": "Pick-Two Draft",
+   "dal": "2026-09-29",
+   "al": "2026-12-02"
+  },
+  {
+   "set": "TRK",
+   "evento": "Magic: The Gathering | Star Trek",
+   "sezione": "Premier Draft",
+   "dal": "2026-11-10",
+   "al": "2027-02-02"
+  },
+  {
+   "set": "FRA",
+   "evento": "Reality Fracture",
+   "sezione": "Premier Draft",
+   "dal": "2026-11-10",
+   "al": "2026-12-02"
+  },
+  {
+   "set": "TRK",
+   "evento": "Magic: The Gathering | Star Trek",
+   "sezione": "Pick-Two Draft",
+   "dal": "2026-11-10",
+   "al": "2027-02-02"
+  },
+  {
+   "set": "TRK",
+   "evento": "Magic: The Gathering | Star Trek",
+   "sezione": "Traditional Draft",
+   "dal": "2026-11-10",
+   "al": "2027-02-02"
+  },
+  {
+   "set": "TRK",
+   "evento": "Magic: The Gathering | Star Trek Sealed",
+   "sezione": "Sealed and Traditional Sealed",
+   "dal": "2026-11-10",
+   "al": "2026-12-08"
+  },
+  {
+   "set": "TRK",
+   "evento": "Magic: The Gathering | Star Trek Traditional Sealed",
+   "sezione": "Sealed and Traditional Sealed",
+   "dal": "2026-11-10",
+   "al": "2026-11-24"
+  },
+  {
+   "set": "TDM",
+   "evento": "Tarkir: Dragonstorm",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2026-11-13",
+   "al": "2026-11-22"
+  },
+  {
+   "set": "TRK",
+   "evento": "Arena Direct for Magic: The Gathering | Star Trek Collector Booster boxes",
+   "sezione": "Arena Direct",
+   "dal": "2026-11-13",
+   "al": "2026-11-22",
+   "tipo_direct": "collector"
+  },
+  {
+   "set": "TRK",
+   "evento": "Magic: The Gathering | Star Trek Contender Draft",
+   "sezione": "Magic: The Gathering | Star Trek Contender Draft",
+   "dal": "2026-11-23",
+   "al": "2026-12-15"
+  },
+  {
+   "set": "SIR",
+   "evento": "Shadows over Innistrad Remastered (Abominable All-Stars)",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2026-11-23",
+   "al": "2026-11-30"
+  },
+  {
+   "set": "TRK",
+   "evento": "Magic: The Gathering | Star Trek",
+   "sezione": "Contender Draft",
+   "dal": "2026-11-23",
+   "al": "2026-12-15"
+  },
+  {
+   "set": "KHM",
+   "evento": "Kaldheim",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2026-12-01",
+   "al": "2026-12-07"
+  },
+  {
+   "set": "TRK",
+   "evento": "Arena Direct for Magic: The Gathering | Star Trek™ Sealed",
+   "sezione": "Social Updates and Discord Integration",
+   "dal": "2026-12-04",
+   "al": "2026-12-13"
+  },
+  {
+   "set": "TRK",
+   "evento": "Arena Direct for Magic: The Gathering | Star Trek Sealed",
+   "sezione": "Arena Direct for Magic: The Gathering | Star Trek Sealed",
+   "dal": "2026-12-04",
+   "al": "2026-12-13"
+  },
+  {
+   "set": "TRK",
+   "evento": "Arena Direct for Magic: The Gathering | Star Trek™ Sealed",
+   "sezione": "Banned and Restricted Announcement",
+   "dal": "2026-12-04",
+   "al": "2026-12-13"
+  },
+  {
+   "set": "TRK",
+   "evento": "Arena Direct for Magic: The Gathering | Star Trek Play Booster boxes",
+   "sezione": "Arena Direct",
+   "dal": "2026-12-04",
+   "al": "2026-12-13",
+   "tipo_direct": "play"
+  },
+  {
+   "set": "ONE",
+   "evento": "Phyrexia: All Will Be One",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2026-12-08",
+   "al": "2026-12-14"
+  },
+  {
+   "set": "DOM",
+   "evento": "Dominaria",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2026-12-15",
+   "al": "2026-12-21"
+  },
+  {
+   "set": "ECL",
+   "evento": "Arena Direct for Lorwyn Eclipsed Sealed",
+   "sezione": "In this edition:",
+   "dal": "2026-12-18",
+   "al": "2026-12-20"
+  },
+  {
+   "set": "ECL",
+   "evento": "Arena Direct for Lorwyn Eclipsed Sealed",
+   "sezione": "Arena Direct for Lorwyn Eclipsed Sealed",
+   "dal": "2026-12-18",
+   "al": "2026-12-20"
+  },
+  {
+   "set": "ECL",
+   "evento": "Arena Direct for Lorwyn Eclipsed",
+   "sezione": "MTG Arena",
+   "dal": "2026-12-18",
+   "al": "2026-12-20"
+  },
+  {
+   "set": "ECL",
+   "evento": "Arena Direct for Lorwyn Eclipsed Play Booster Boxes",
+   "sezione": "Arena Direct",
+   "dal": "2026-12-18",
+   "al": "2026-12-20",
+   "tipo_direct": "play"
+  },
+  {
+   "set": "WOE",
+   "evento": "Wilds of Eldraine",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2026-12-22",
+   "al": "2026-12-28"
+  },
+  {
+   "set": "THB",
+   "evento": "Theros Beyond Death",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2026-12-29",
+   "al": "2027-01-04"
+  },
+  {
+   "set": "TLA",
+   "evento": "Magic: The Gathering | Avatar: The Last Airbender",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2027-01-05",
+   "al": "2027-01-11"
+  },
+  {
+   "set": "TLA",
+   "evento": "Arena Direct for Magic: The Gathering | Avatar: The Last Airbender Play Booster boxes",
+   "sezione": "Arena Direct",
+   "dal": "2027-01-05",
+   "al": "2027-01-10",
+   "tipo_direct": "play"
+  },
+  {
+   "set": "DSK",
+   "evento": "Duskmourn: House of Horror",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2027-01-12",
+   "al": "2027-01-18"
+  },
+  {
+   "set": "TRK",
+   "evento": "Best-of-One Magic: The Gathering | Star Trek Sealed",
+   "sezione": "January Format: Standard",
+   "dal": "2027-01-17",
+   "al": "2027-01-17"
+  },
+  {
+   "set": "LCI",
+   "evento": "The Lost Caverns of Ixalan",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2027-01-19",
+   "al": "2027-01-25"
+  },
+  {
+   "set": "FIN",
+   "evento": "Magic: The Gathering —FINAL FANTASY",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2027-01-26",
+   "al": "2027-02-01"
+  }
+ ],
+ "calendario_letto": "2026-12-18T16:48:37.127Z",
+ "in_preparazione": [
+  "TRK",
+  "DOM",
+  "ECL",
+  "WOE"
+ ],
+ "prossimi_eventi": [
+  {
+   "set": "TRK",
+   "evento": "Magic: The Gathering | Star Trek",
+   "sezione": "Premier Draft",
+   "dal": "2026-11-10",
+   "al": "2027-02-02"
+  },
+  {
+   "set": "TRK",
+   "evento": "Magic: The Gathering | Star Trek",
+   "sezione": "Pick-Two Draft",
+   "dal": "2026-11-10",
+   "al": "2027-02-02"
+  },
+  {
+   "set": "TRK",
+   "evento": "Magic: The Gathering | Star Trek",
+   "sezione": "Traditional Draft",
+   "dal": "2026-11-10",
+   "al": "2027-02-02"
+  },
+  {
+   "set": "DOM",
+   "evento": "Dominaria",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2026-12-15",
+   "al": "2026-12-21"
+  },
+  {
+   "set": "ECL",
+   "evento": "Arena Direct for Lorwyn Eclipsed Sealed",
+   "sezione": "In this edition:",
+   "dal": "2026-12-18",
+   "al": "2026-12-20"
+  },
+  {
+   "set": "ECL",
+   "evento": "Arena Direct for Lorwyn Eclipsed Sealed",
+   "sezione": "Arena Direct for Lorwyn Eclipsed Sealed",
+   "dal": "2026-12-18",
+   "al": "2026-12-20"
+  },
+  {
+   "set": "ECL",
+   "evento": "Arena Direct for Lorwyn Eclipsed",
+   "sezione": "MTG Arena",
+   "dal": "2026-12-18",
+   "al": "2026-12-20"
+  },
+  {
+   "set": "ECL",
+   "evento": "Arena Direct for Lorwyn Eclipsed Play Booster Boxes",
+   "sezione": "Arena Direct",
+   "dal": "2026-12-18",
+   "al": "2026-12-20"
+  },
+  {
+   "set": "WOE",
+   "evento": "Wilds of Eldraine",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2026-12-22",
+   "al": "2026-12-28"
+  },
+  {
+   "set": "THB",
+   "evento": "Theros Beyond Death",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2026-12-29",
+   "al": "2027-01-04"
+  },
+  {
+   "set": "TLA",
+   "evento": "Magic: The Gathering | Avatar: The Last Airbender",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2027-01-05",
+   "al": "2027-01-11"
+  },
+  {
+   "set": "TLA",
+   "evento": "Arena Direct for Magic: The Gathering | Avatar: The Last Airbender Play Booster boxes",
+   "sezione": "Arena Direct",
+   "dal": "2027-01-05",
+   "al": "2027-01-10"
+  },
+  {
+   "set": "DSK",
+   "evento": "Duskmourn: House of Horror",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2027-01-12",
+   "al": "2027-01-18"
+  },
+  {
+   "set": "TRK",
+   "evento": "Best-of-One Magic: The Gathering | Star Trek Sealed",
+   "sezione": "January Format: Standard",
+   "dal": "2027-01-17",
+   "al": "2027-01-17"
+  },
+  {
+   "set": "LCI",
+   "evento": "The Lost Caverns of Ixalan",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2027-01-19",
+   "al": "2027-01-25"
+  },
+  {
+   "set": "FIN",
+   "evento": "Magic: The Gathering —FINAL FANTASY",
+   "sezione": "Flashback Premier Draft",
+   "dal": "2027-01-26",
+   "al": "2027-02-01"
+  }
+ ]
 }
