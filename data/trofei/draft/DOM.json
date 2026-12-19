@@ -3471,7 +3471,23 @@
    "format": "PremierDraft",
    "tipo": "draft",
    "first_seen": "2026-12-19T03:02:23.647Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Diamond-3",
+    "end_rank": "Diamond-2",
+    "colors": "UB",
+    "aggregate_id": "18c96b773be34d0a8d8565c4229d18bb",
+    "deck_index": 0,
+    "time": "2026-12-19 03:14:52",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-19T04:01:45.603Z"
   }
  ],
- "updated_at": "2026-12-19T03:02:48.506Z"
+ "updated_at": "2026-12-19T04:02:09.919Z"
 }
