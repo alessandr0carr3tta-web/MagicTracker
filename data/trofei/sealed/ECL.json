@@ -6873,7 +6873,109 @@
    "tipo": "sealed",
    "arena_direct": "play",
    "first_seen": "2026-12-18T23:50:03.339Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WUr",
+    "aggregate_id": "37588d1d3075420ab0be60bd733f7469",
+    "deck_index": 1,
+    "time": "2026-12-19 01:05:13",
+    "has_draft": false
+   },
+   "format": "ArenaDirect_Sealed",
+   "tipo": "sealed",
+   "arena_direct": "play",
+   "first_seen": "2026-12-19T01:24:57.594Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WBG",
+    "aggregate_id": "5ac50564e8ec4e1b9c71b35603994511",
+    "deck_index": 1,
+    "time": "2026-12-19 00:40:14",
+    "has_draft": false
+   },
+   "format": "ArenaDirect_Sealed",
+   "tipo": "sealed",
+   "arena_direct": "play",
+   "first_seen": "2026-12-19T01:24:57.594Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WUr",
+    "aggregate_id": "d02c56d66b794d62831dc62142cdfcdb",
+    "deck_index": 0,
+    "time": "2026-12-19 00:33:11",
+    "has_draft": false
+   },
+   "format": "ArenaDirect_Sealed",
+   "tipo": "sealed",
+   "arena_direct": "play",
+   "first_seen": "2026-12-19T01:24:57.594Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBg",
+    "aggregate_id": "c87f164a259b4e1abea9efc77292e73e",
+    "deck_index": 0,
+    "time": "2026-12-19 00:28:58",
+    "has_draft": false
+   },
+   "format": "ArenaDirect_Sealed",
+   "tipo": "sealed",
+   "arena_direct": "play",
+   "first_seen": "2026-12-19T01:24:57.594Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UR",
+    "aggregate_id": "3619e7f9e1b04ee9b16d732a7f5a7b98",
+    "deck_index": 0,
+    "time": "2026-12-19 00:13:11",
+    "has_draft": false
+   },
+   "format": "ArenaDirect_Sealed",
+   "tipo": "sealed",
+   "arena_direct": "play",
+   "first_seen": "2026-12-19T01:24:57.594Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "URwg",
+    "aggregate_id": "33c21b052d4b49aca136844188b7e487",
+    "deck_index": 2,
+    "time": "2026-12-18 23:52:27",
+    "has_draft": false
+   },
+   "format": "ArenaDirect_Sealed",
+   "tipo": "sealed",
+   "arena_direct": "play",
+   "first_seen": "2026-12-19T01:24:57.594Z"
   }
  ],
- "updated_at": "2026-12-18T23:50:36.985Z"
+ "updated_at": "2026-12-19T01:25:32.679Z"
 }
