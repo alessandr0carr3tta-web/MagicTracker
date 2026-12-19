@@ -2,10 +2,10 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2026-12-19T16:32:35.676Z",
-   "ultimo_trofeo": "2026-12-19T16:30:53.000Z",
+   "ultimo_controllo": "2026-12-19T16:55:52.748Z",
+   "ultimo_trofeo": "2026-12-19T16:51:29.000Z",
    "nuovi_7_giorni": 1468,
-   "preparazione": "2026-12-19T16:32:35.676Z"
+   "preparazione": "2026-12-19T16:55:52.748Z"
   },
   "FRA": {
    "ultimo_controllo": "2026-12-19T07:18:25.707Z",
@@ -50,11 +50,11 @@
    "nuovi_7_giorni": 0
   },
   "ECL": {
-   "ultimo_controllo": "2026-12-19T16:33:09.442Z",
+   "ultimo_controllo": "2026-12-19T16:56:27.749Z",
    "ultimo_trofeo": "2026-12-19T16:02:21.000Z",
    "attiva": true,
    "nuovi_7_giorni": 61,
-   "preparazione": "2026-12-19T16:33:09.442Z"
+   "preparazione": "2026-12-19T16:56:27.749Z"
   },
   "Y26ECL": {
    "ultimo_controllo": "2026-12-19T07:18:59.839Z",
@@ -190,11 +190,11 @@
    "nuovi_7_giorni": 0
   },
   "WOE": {
-   "ultimo_controllo": "2026-12-19T16:33:42.953Z",
+   "ultimo_controllo": "2026-12-19T16:57:02.439Z",
    "ultimo_trofeo": "2025-09-23T17:11:26.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0,
-   "preparazione": "2026-12-19T16:33:42.953Z"
+   "preparazione": "2026-12-19T16:57:02.439Z"
   },
   "Y24WOE": {
    "ultimo_controllo": "2026-12-18T23:53:58.326Z",
@@ -226,7 +226,7 @@
    "nuovi_7_giorni": 0
   },
   "ONE": {
-   "ultimo_controllo": "2026-12-19T16:34:16.625Z",
+   "ultimo_controllo": "2026-12-19T16:57:37.514Z",
    "ultimo_trofeo": "2026-12-15T16:43:06.000Z",
    "attiva": true,
    "nuovi_7_giorni": 143
@@ -317,7 +317,7 @@
    "nuovi_7_giorni": 0
   },
   "KHM": {
-   "ultimo_controllo": "2026-12-19T16:34:50.293Z",
+   "ultimo_controllo": "2026-12-19T16:58:12.389Z",
    "ultimo_trofeo": "2026-12-08T18:51:19.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0
@@ -379,11 +379,11 @@
    "nuovi_7_giorni": 0
   },
   "DOM": {
-   "ultimo_controllo": "2026-12-19T16:35:23.756Z",
+   "ultimo_controllo": "2026-12-19T16:58:47.331Z",
    "attiva": true,
-   "nuovi_7_giorni": 251,
-   "ultimo_trofeo": "2026-12-19T15:58:26.000Z",
-   "preparazione": "2026-12-19T16:35:23.756Z"
+   "nuovi_7_giorni": 255,
+   "ultimo_trofeo": "2026-12-19T16:53:50.000Z",
+   "preparazione": "2026-12-19T16:58:47.331Z"
   },
   "RIX": {
    "ultimo_controllo": "2026-12-19T15:56:42.029Z",
@@ -415,7 +415,7 @@
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2026-12-19T16:38:45.313Z",
+ "aggiornato": "2026-12-19T16:58:47.344Z",
  "calendario": [
   {
    "set": "FRA",
