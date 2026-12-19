@@ -6975,7 +6975,92 @@
    "tipo": "sealed",
    "arena_direct": "play",
    "first_seen": "2026-12-19T01:24:57.594Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBG",
+    "aggregate_id": "702b31d0c3094aeeafc479f3edc77783",
+    "deck_index": 0,
+    "time": "2026-12-19 02:41:35",
+    "has_draft": false
+   },
+   "format": "ArenaDirect_Sealed",
+   "tipo": "sealed",
+   "arena_direct": "play",
+   "first_seen": "2026-12-19T02:59:56.687Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "URg",
+    "aggregate_id": "8d46545294294c28a905971f82abf95a",
+    "deck_index": 1,
+    "time": "2026-12-19 02:32:32",
+    "has_draft": false
+   },
+   "format": "ArenaDirect_Sealed",
+   "tipo": "sealed",
+   "arena_direct": "play",
+   "first_seen": "2026-12-19T02:59:56.687Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WRu",
+    "aggregate_id": "33dcef1e9af94ca8bccdd6d3e86c2b8c",
+    "deck_index": 0,
+    "time": "2026-12-19 01:53:06",
+    "has_draft": false
+   },
+   "format": "ArenaDirect_Sealed",
+   "tipo": "sealed",
+   "arena_direct": "play",
+   "first_seen": "2026-12-19T02:59:56.687Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "BGr",
+    "aggregate_id": "27f3537140694e438b933a80206fd877",
+    "deck_index": 0,
+    "time": "2026-12-19 01:32:06",
+    "has_draft": false
+   },
+   "format": "ArenaDirect_Sealed",
+   "tipo": "sealed",
+   "arena_direct": "play",
+   "first_seen": "2026-12-19T02:59:56.687Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "WR",
+    "aggregate_id": "7e6aa7caa2b246c885e472476b9ece47",
+    "deck_index": 2,
+    "time": "2026-12-19 01:29:31",
+    "has_draft": false
+   },
+   "format": "ArenaDirect_Sealed",
+   "tipo": "sealed",
+   "arena_direct": "play",
+   "first_seen": "2026-12-19T02:59:56.687Z"
   }
  ],
- "updated_at": "2026-12-19T01:25:32.679Z"
+ "updated_at": "2026-12-19T03:00:31.074Z"
 }
