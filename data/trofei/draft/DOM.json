@@ -4271,7 +4271,87 @@
    "format": "PremierDraft",
    "tipo": "draft",
    "first_seen": "2026-12-19T21:52:45.981Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Mythic-1",
+    "end_rank": "Mythic-1",
+    "colors": "URb",
+    "aggregate_id": "41c20a35499e49bfa7e20d4626b9f3fb",
+    "deck_index": 0,
+    "time": "2026-12-19 22:43:57",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-19T22:52:24.885Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Platinum-2",
+    "end_rank": "Platinum-1",
+    "colors": "WRu",
+    "aggregate_id": "327abf96610145f4978507cb6d4e5aad",
+    "deck_index": 0,
+    "time": "2026-12-19 22:28:21",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-19T22:52:24.885Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Gold-2",
+    "end_rank": "Platinum-4",
+    "colors": "BGr",
+    "aggregate_id": "9d14bd01a92047ad816ee764f16948b7",
+    "deck_index": 0,
+    "time": "2026-12-19 22:17:23",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-19T22:52:24.885Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": "Diamond-4",
+    "end_rank": "Diamond-2",
+    "colors": "WGb",
+    "aggregate_id": "9502e25d946344279970b63fb65a91ac",
+    "deck_index": 2,
+    "time": "2026-12-19 22:14:03",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-19T22:52:24.885Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Platinum-3",
+    "end_rank": "Platinum-2",
+    "colors": "UBR",
+    "aggregate_id": "58d95196bb9f4cc5932aa4d1dc97cf1f",
+    "deck_index": 1,
+    "time": "2026-12-19 22:10:49",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-19T22:52:24.885Z"
   }
  ],
- "updated_at": "2026-12-19T21:53:10.451Z"
+ "updated_at": "2026-12-19T22:52:49.209Z"
 }
