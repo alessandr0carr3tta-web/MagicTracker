@@ -3999,7 +3999,23 @@
    "format": "PremierDraft",
    "tipo": "draft",
    "first_seen": "2026-12-19T15:54:30.664Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": "Platinum-2",
+    "end_rank": "Platinum-1",
+    "colors": "WU",
+    "aggregate_id": "3765a518944647e7ae88b7e28dadb28c",
+    "deck_index": 0,
+    "time": "2026-12-19 15:58:26",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-19T16:34:59.478Z"
   }
  ],
- "updated_at": "2026-12-19T15:54:55.977Z"
+ "updated_at": "2026-12-19T16:35:23.755Z"
 }
