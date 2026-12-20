@@ -4591,7 +4591,23 @@
    "format": "PremierDraft",
    "tipo": "draft",
    "first_seen": "2026-12-20T04:02:12.828Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Diamond-1",
+    "end_rank": "Mythic-1",
+    "colors": "BGu",
+    "aggregate_id": "dca255df299747baafc8d761ab2bfdf5",
+    "deck_index": 0,
+    "time": "2026-12-20 04:06:26",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-20T05:00:35.062Z"
   }
  ],
- "updated_at": "2026-12-20T04:02:38.144Z"
+ "updated_at": "2026-12-20T05:00:59.331Z"
 }
