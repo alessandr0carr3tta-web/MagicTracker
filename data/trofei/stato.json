@@ -2,13 +2,13 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2026-12-20T23:57:45.706Z",
-   "ultimo_trofeo": "2026-12-20T23:48:55.000Z",
-   "nuovi_7_giorni": 1376,
-   "preparazione": "2026-12-20T23:57:45.706Z"
+   "ultimo_controllo": "2026-12-21T01:49:38.741Z",
+   "ultimo_trofeo": "2026-12-21T01:25:09.000Z",
+   "nuovi_7_giorni": 1370,
+   "preparazione": "2026-12-21T01:49:38.741Z"
   },
   "FRA": {
-   "ultimo_controllo": "2026-12-20T04:03:14.417Z",
+   "ultimo_controllo": "2026-12-21T01:53:09.626Z",
    "ultimo_trofeo": "2026-12-01T18:51:54.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
@@ -50,32 +50,32 @@
    "nuovi_7_giorni": 0
   },
   "ECL": {
-   "ultimo_controllo": "2026-12-20T23:58:19.885Z",
+   "ultimo_controllo": "2026-12-21T01:50:14.014Z",
    "ultimo_trofeo": "2026-12-20T22:04:20.000Z",
    "attiva": true,
    "nuovi_7_giorni": 128,
-   "preparazione": "2026-12-20T23:58:19.885Z"
+   "preparazione": "2026-12-21T01:50:14.014Z"
   },
   "Y26ECL": {
-   "ultimo_controllo": "2026-12-20T04:03:49.549Z",
+   "ultimo_controllo": "2026-12-21T01:53:44.474Z",
    "ultimo_trofeo": "2026-02-18T01:27:25.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "TLA": {
-   "ultimo_controllo": "2026-12-20T04:04:25.641Z",
+   "ultimo_controllo": "2026-12-21T01:54:20.290Z",
    "ultimo_trofeo": "2026-08-03T17:46:01.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "OM1": {
-   "ultimo_controllo": "2026-12-20T04:05:01.049Z",
+   "ultimo_controllo": "2026-12-21T01:54:55.341Z",
    "ultimo_trofeo": "2025-10-19T18:44:07.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "EOE": {
-   "ultimo_controllo": "2026-12-20T04:05:34.564Z",
+   "ultimo_controllo": "2026-12-21T01:55:29.558Z",
    "ultimo_trofeo": "2026-11-09T22:53:33.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
@@ -190,11 +190,11 @@
    "nuovi_7_giorni": 0
   },
   "WOE": {
-   "ultimo_controllo": "2026-12-20T23:58:53.901Z",
+   "ultimo_controllo": "2026-12-21T01:50:48.945Z",
    "ultimo_trofeo": "2025-09-23T17:11:26.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0,
-   "preparazione": "2026-12-20T23:58:53.901Z"
+   "preparazione": "2026-12-21T01:50:48.945Z"
   },
   "Y24WOE": {
    "ultimo_controllo": "2026-12-20T17:24:28.288Z",
@@ -220,16 +220,16 @@
    "nuovi_7_giorni": 0
   },
   "SIR": {
-   "ultimo_controllo": "2026-12-20T04:06:07.675Z",
+   "ultimo_controllo": "2026-12-21T01:56:02.614Z",
    "ultimo_trofeo": "2026-12-01T18:01:51.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "ONE": {
-   "ultimo_controllo": "2026-12-20T23:59:28.166Z",
+   "ultimo_controllo": "2026-12-21T01:51:23.865Z",
    "ultimo_trofeo": "2026-12-15T16:43:06.000Z",
    "attiva": true,
-   "nuovi_7_giorni": 80
+   "nuovi_7_giorni": 75
   },
   "Y23ONE": {
    "ultimo_controllo": "2026-12-20T18:04:17.393Z",
@@ -317,7 +317,7 @@
    "nuovi_7_giorni": 0
   },
   "KHM": {
-   "ultimo_controllo": "2026-12-21T00:00:02.178Z",
+   "ultimo_controllo": "2026-12-21T01:51:58.827Z",
    "ultimo_trofeo": "2026-12-08T18:51:19.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0
@@ -379,11 +379,11 @@
    "nuovi_7_giorni": 0
   },
   "DOM": {
-   "ultimo_controllo": "2026-12-21T00:00:36.480Z",
+   "ultimo_controllo": "2026-12-21T01:52:33.808Z",
    "attiva": true,
-   "nuovi_7_giorni": 335,
-   "ultimo_trofeo": "2026-12-20T23:32:24.000Z",
-   "preparazione": "2026-12-21T00:00:36.480Z"
+   "nuovi_7_giorni": 340,
+   "ultimo_trofeo": "2026-12-21T01:46:59.000Z",
+   "preparazione": "2026-12-21T01:52:33.808Z"
   },
   "RIX": {
    "ultimo_controllo": "2026-12-20T14:18:08.649Z",
@@ -415,7 +415,7 @@
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2026-12-21T00:03:27.722Z",
+ "aggiornato": "2026-12-21T01:56:02.631Z",
  "calendario": [
   {
    "set": "FRA",
@@ -674,34 +674,6 @@
    "sezione": "Flashback Premier Draft",
    "dal": "2026-12-15",
    "al": "2026-12-21"
-  },
-  {
-   "set": "ECL",
-   "evento": "Arena Direct for Lorwyn Eclipsed Sealed",
-   "sezione": "In this edition:",
-   "dal": "2026-12-18",
-   "al": "2026-12-20"
-  },
-  {
-   "set": "ECL",
-   "evento": "Arena Direct for Lorwyn Eclipsed Sealed",
-   "sezione": "Arena Direct for Lorwyn Eclipsed Sealed",
-   "dal": "2026-12-18",
-   "al": "2026-12-20"
-  },
-  {
-   "set": "ECL",
-   "evento": "Arena Direct for Lorwyn Eclipsed",
-   "sezione": "MTG Arena",
-   "dal": "2026-12-18",
-   "al": "2026-12-20"
-  },
-  {
-   "set": "ECL",
-   "evento": "Arena Direct for Lorwyn Eclipsed Play Booster Boxes",
-   "sezione": "Arena Direct",
-   "dal": "2026-12-18",
-   "al": "2026-12-20"
   },
   {
    "set": "WOE",
