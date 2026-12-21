@@ -2,10 +2,10 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2026-12-21T09:24:12.031Z",
-   "ultimo_trofeo": "2026-12-21T09:18:02.000Z",
-   "nuovi_7_giorni": 1365,
-   "preparazione": "2026-12-21T09:24:12.031Z"
+   "ultimo_controllo": "2026-12-21T11:08:13.650Z",
+   "ultimo_trofeo": "2026-12-21T10:57:18.000Z",
+   "nuovi_7_giorni": 1370,
+   "preparazione": "2026-12-21T11:08:13.650Z"
   },
   "FRA": {
    "ultimo_controllo": "2026-12-21T01:53:09.626Z",
@@ -50,11 +50,11 @@
    "nuovi_7_giorni": 0
   },
   "ECL": {
-   "ultimo_controllo": "2026-12-21T09:24:45.700Z",
+   "ultimo_controllo": "2026-12-21T11:08:47.747Z",
    "ultimo_trofeo": "2026-12-20T22:04:20.000Z",
    "attiva": true,
    "nuovi_7_giorni": 128,
-   "preparazione": "2026-12-21T09:24:45.700Z"
+   "preparazione": "2026-12-21T11:08:47.747Z"
   },
   "Y26ECL": {
    "ultimo_controllo": "2026-12-21T01:53:44.474Z",
@@ -174,12 +174,12 @@
    "nuovi_7_giorni": 0
   },
   "Y24MKM": {
-   "ultimo_controllo": "2026-12-20T14:17:01.669Z",
+   "ultimo_controllo": "2026-12-21T11:11:37.922Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "LCI": {
-   "ultimo_controllo": "2026-12-20T14:17:35.185Z",
+   "ultimo_controllo": "2026-12-21T11:12:12.049Z",
    "ultimo_trofeo": "2025-05-27T16:14:27.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
@@ -190,11 +190,11 @@
    "nuovi_7_giorni": 0
   },
   "WOE": {
-   "ultimo_controllo": "2026-12-21T09:25:19.139Z",
+   "ultimo_controllo": "2026-12-21T11:09:21.576Z",
    "ultimo_trofeo": "2025-09-23T17:11:26.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0,
-   "preparazione": "2026-12-21T09:25:19.139Z"
+   "preparazione": "2026-12-21T11:09:21.576Z"
   },
   "Y24WOE": {
    "ultimo_controllo": "2026-12-20T17:24:28.288Z",
@@ -226,10 +226,10 @@
    "nuovi_7_giorni": 0
   },
   "ONE": {
-   "ultimo_controllo": "2026-12-21T09:25:52.572Z",
+   "ultimo_controllo": "2026-12-21T11:09:55.688Z",
    "ultimo_trofeo": "2026-12-15T16:43:06.000Z",
    "attiva": true,
-   "nuovi_7_giorni": 61
+   "nuovi_7_giorni": 56
   },
   "Y23ONE": {
    "ultimo_controllo": "2026-12-20T18:04:17.393Z",
@@ -317,7 +317,7 @@
    "nuovi_7_giorni": 0
   },
   "KHM": {
-   "ultimo_controllo": "2026-12-21T09:26:26.091Z",
+   "ultimo_controllo": "2026-12-21T11:10:29.697Z",
    "ultimo_trofeo": "2026-12-08T18:51:19.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0
@@ -351,23 +351,23 @@
    "nuovi_7_giorni": 0
   },
   "THB": {
-   "ultimo_controllo": "2026-12-20T11:54:34.910Z",
+   "ultimo_controllo": "2026-12-21T11:12:46.085Z",
    "nuovi_7_giorni": 0,
    "attiva": false
   },
   "ELD": {
-   "ultimo_controllo": "2026-12-20T11:55:08.602Z",
+   "ultimo_controllo": "2026-12-21T11:13:20.393Z",
    "ultimo_trofeo": "2025-08-13T14:54:17.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "M20": {
-   "ultimo_controllo": "2026-12-20T11:55:42.115Z",
+   "ultimo_controllo": "2026-12-21T11:13:53.775Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "WAR": {
-   "ultimo_controllo": "2026-12-20T11:56:15.745Z",
+   "ultimo_controllo": "2026-12-21T11:14:26.926Z",
    "nuovi_7_giorni": 0,
    "attiva": false,
    "ultimo_trofeo": "2026-08-13T12:52:37.000Z"
@@ -379,11 +379,11 @@
    "nuovi_7_giorni": 0
   },
   "DOM": {
-   "ultimo_controllo": "2026-12-21T09:26:59.563Z",
+   "ultimo_controllo": "2026-12-21T11:11:03.642Z",
    "attiva": true,
-   "nuovi_7_giorni": 356,
-   "ultimo_trofeo": "2026-12-21T09:12:22.000Z",
-   "preparazione": "2026-12-21T09:26:59.563Z"
+   "nuovi_7_giorni": 359,
+   "ultimo_trofeo": "2026-12-21T10:39:54.000Z",
+   "preparazione": "2026-12-21T11:11:03.642Z"
   },
   "RIX": {
    "ultimo_controllo": "2026-12-20T14:18:08.649Z",
@@ -415,7 +415,7 @@
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2026-12-21T09:30:20.762Z",
+ "aggiornato": "2026-12-21T11:14:26.934Z",
  "calendario": [
   {
    "set": "FRA",
@@ -639,7 +639,7 @@
    "al": "2027-02-01"
   }
  ],
- "calendario_letto": "2026-12-21T04:17:10.560Z",
+ "calendario_letto": "2026-12-21T11:07:36.858Z",
  "in_preparazione": [
   "TRK",
   "DOM",
