@@ -2,10 +2,10 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2026-12-22T07:33:57.835Z",
-   "ultimo_trofeo": "2026-12-22T06:59:38.000Z",
-   "nuovi_7_giorni": 1335,
-   "preparazione": "2026-12-22T07:33:57.835Z"
+   "ultimo_controllo": "2026-12-22T09:08:44.276Z",
+   "ultimo_trofeo": "2026-12-22T08:41:34.000Z",
+   "nuovi_7_giorni": 1338,
+   "preparazione": "2026-12-22T09:08:44.276Z"
   },
   "FRA": {
    "ultimo_controllo": "2026-12-21T22:01:15.702Z",
@@ -50,11 +50,11 @@
    "nuovi_7_giorni": 0
   },
   "ECL": {
-   "ultimo_controllo": "2026-12-22T07:34:32.160Z",
+   "ultimo_controllo": "2026-12-22T09:09:19.467Z",
    "ultimo_trofeo": "2026-12-20T22:04:20.000Z",
    "attiva": true,
    "nuovi_7_giorni": 128,
-   "preparazione": "2026-12-22T07:34:32.160Z"
+   "preparazione": "2026-12-22T09:09:19.467Z"
   },
   "Y26ECL": {
    "ultimo_controllo": "2026-12-21T22:01:51.494Z",
@@ -190,11 +190,11 @@
    "nuovi_7_giorni": 0
   },
   "WOE": {
-   "ultimo_controllo": "2026-12-22T07:35:06.371Z",
+   "ultimo_controllo": "2026-12-22T09:09:54.483Z",
    "ultimo_trofeo": "2025-09-23T17:11:26.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0,
-   "preparazione": "2026-12-22T07:35:06.371Z"
+   "preparazione": "2026-12-22T09:09:54.483Z"
   },
   "Y24WOE": {
    "ultimo_controllo": "2026-12-21T13:32:56.988Z",
@@ -226,10 +226,10 @@
    "nuovi_7_giorni": 0
   },
   "ONE": {
-   "ultimo_controllo": "2026-12-22T07:35:40.392Z",
+   "ultimo_controllo": "2026-12-22T09:10:29.230Z",
    "ultimo_trofeo": "2026-12-15T16:43:06.000Z",
    "attiva": true,
-   "nuovi_7_giorni": 13
+   "nuovi_7_giorni": 11
   },
   "Y23ONE": {
    "ultimo_controllo": "2026-12-21T15:14:04.272Z",
@@ -317,7 +317,7 @@
    "nuovi_7_giorni": 0
   },
   "KHM": {
-   "ultimo_controllo": "2026-12-22T07:36:14.641Z",
+   "ultimo_controllo": "2026-12-22T09:11:04.105Z",
    "ultimo_trofeo": "2026-12-08T18:51:19.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0
@@ -351,10 +351,10 @@
    "nuovi_7_giorni": 0
   },
   "THB": {
-   "ultimo_controllo": "2026-12-22T07:36:48.705Z",
+   "ultimo_controllo": "2026-12-22T09:11:38.799Z",
    "nuovi_7_giorni": 0,
    "attiva": true,
-   "preparazione": "2026-12-22T07:36:48.705Z"
+   "preparazione": "2026-12-22T09:11:38.799Z"
   },
   "ELD": {
    "ultimo_controllo": "2026-12-22T07:39:05.051Z",
@@ -374,49 +374,49 @@
    "ultimo_trofeo": "2026-08-13T12:52:37.000Z"
   },
   "M19": {
-   "ultimo_controllo": "2026-12-21T12:05:32.950Z",
+   "ultimo_controllo": "2026-12-22T09:12:48.776Z",
    "ultimo_trofeo": "2025-07-22T16:03:27.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "DOM": {
-   "ultimo_controllo": "2026-12-22T07:37:22.699Z",
+   "ultimo_controllo": "2026-12-22T09:12:13.813Z",
    "attiva": true,
-   "nuovi_7_giorni": 408,
-   "ultimo_trofeo": "2026-12-22T06:47:07.000Z",
-   "preparazione": "2026-12-22T07:37:22.700Z"
+   "nuovi_7_giorni": 411,
+   "ultimo_trofeo": "2026-12-22T08:58:10.000Z",
+   "preparazione": "2026-12-22T09:12:13.813Z"
   },
   "RIX": {
-   "ultimo_controllo": "2026-12-21T12:06:07.988Z",
+   "ultimo_controllo": "2026-12-22T09:13:23.753Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "GRN": {
-   "ultimo_controllo": "2026-12-21T12:06:42.943Z",
+   "ultimo_controllo": "2026-12-22T09:13:58.587Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "RNA": {
-   "ultimo_controllo": "2026-12-21T12:07:17.858Z",
+   "ultimo_controllo": "2026-12-22T09:14:32.444Z",
    "ultimo_trofeo": "2025-07-15T17:21:58.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "KTK": {
-   "ultimo_controllo": "2026-12-21T12:07:51.281Z",
+   "ultimo_controllo": "2026-12-22T09:15:05.485Z",
    "attiva": false,
    "nuovi_7_giorni": 0,
    "ultimo_trofeo": "2025-05-27T18:46:04.000Z"
   },
   "XLN": {
-   "ultimo_controllo": "2026-12-21T12:08:24.326Z",
+   "ultimo_controllo": "2026-12-22T09:15:38.528Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   }
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2026-12-22T07:40:11.558Z",
+ "aggiornato": "2026-12-22T09:15:38.542Z",
  "calendario": [
   {
    "set": "FRA",
