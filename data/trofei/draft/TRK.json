@@ -53759,7 +53759,87 @@
    "format": "TradDraft",
    "tipo": "draft",
    "first_seen": "2026-12-22T04:10:06.138Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 0,
+    "start_rank": "Diamond-2",
+    "end_rank": "Diamond-1",
+    "colors": "BR",
+    "aggregate_id": "082577050fce4305ac36288033336686",
+    "deck_index": 0,
+    "time": "2026-12-22 05:07:59",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-22T05:11:20.387Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 1,
+    "start_rank": "Platinum-2",
+    "end_rank": "Platinum-1",
+    "colors": "UGr",
+    "aggregate_id": "5d368ad0f54f4944814c3834c4a8205a",
+    "deck_index": 0,
+    "time": "2026-12-22 04:52:05",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-22T05:11:20.387Z"
+  },
+  {
+   "row": {
+    "wins": 7,
+    "losses": 2,
+    "start_rank": "Diamond-3",
+    "end_rank": "Diamond-2",
+    "colors": "WR",
+    "aggregate_id": "7f83e4e6a1a64952b01a2594b419aadf",
+    "deck_index": 0,
+    "time": "2026-12-22 04:28:00",
+    "has_draft": true
+   },
+   "format": "PremierDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-22T05:11:20.387Z"
+  },
+  {
+   "row": {
+    "wins": 3,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "RGwu",
+    "aggregate_id": "34cf97cd23b14d3494fffe08f30107db",
+    "deck_index": 1,
+    "time": "2026-12-22 05:04:36",
+    "has_draft": true
+   },
+   "format": "TradDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-22T05:11:42.481Z"
+  },
+  {
+   "row": {
+    "wins": 3,
+    "losses": 0,
+    "start_rank": null,
+    "end_rank": null,
+    "colors": "UBGr",
+    "aggregate_id": "67ea5c0f81ca4fb7944b7cc25c153467",
+    "deck_index": 1,
+    "time": "2026-12-22 04:20:55",
+    "has_draft": true
+   },
+   "format": "TradDraft",
+   "tipo": "draft",
+   "first_seen": "2026-12-22T05:11:42.481Z"
   }
  ],
- "updated_at": "2026-12-22T04:10:09.141Z"
+ "updated_at": "2026-12-22T05:11:45.483Z"
 }
