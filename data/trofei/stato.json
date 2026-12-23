@@ -2,10 +2,10 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2026-12-23T02:36:35.800Z",
-   "ultimo_trofeo": "2026-12-23T02:31:02.000Z",
-   "nuovi_7_giorni": 1361,
-   "preparazione": "2026-12-23T02:36:35.800Z"
+   "ultimo_controllo": "2026-12-23T10:27:57.860Z",
+   "ultimo_trofeo": "2026-12-23T10:06:42.000Z",
+   "nuovi_7_giorni": 1366,
+   "preparazione": "2026-12-23T10:27:57.860Z"
   },
   "FRA": {
    "ultimo_controllo": "2026-12-22T22:15:58.989Z",
@@ -50,7 +50,7 @@
    "nuovi_7_giorni": 0
   },
   "ECL": {
-   "ultimo_controllo": "2026-12-23T02:37:10.131Z",
+   "ultimo_controllo": "2026-12-23T10:28:33.378Z",
    "ultimo_trofeo": "2026-12-20T22:04:20.000Z",
    "attiva": true,
    "nuovi_7_giorni": 128,
@@ -93,7 +93,7 @@
    "nuovi_7_giorni": 0
   },
   "TDM": {
-   "ultimo_controllo": "2026-12-23T02:37:44.251Z",
+   "ultimo_controllo": "2026-12-23T10:29:08.646Z",
    "ultimo_trofeo": "2026-11-25T03:21:07.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0
@@ -129,35 +129,35 @@
    "nuovi_7_giorni": 0
   },
   "DSK": {
-   "ultimo_controllo": "2026-12-22T03:15:45.051Z",
+   "ultimo_controllo": "2026-12-23T10:32:05.377Z",
    "ultimo_trofeo": "2026-07-29T09:04:12.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "Y25DSK": {
-   "ultimo_controllo": "2026-12-22T03:16:18.419Z",
+   "ultimo_controllo": "2026-12-23T10:32:40.845Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "BLB": {
-   "ultimo_controllo": "2026-12-22T06:10:20.916Z",
+   "ultimo_controllo": "2026-12-23T10:33:16.361Z",
    "ultimo_trofeo": "2026-04-13T18:03:28.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "Y25BLB": {
-   "ultimo_controllo": "2026-12-22T06:10:54.699Z",
+   "ultimo_controllo": "2026-12-23T10:33:51.091Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "MH3": {
-   "ultimo_controllo": "2026-12-22T06:11:29.253Z",
+   "ultimo_controllo": "2026-12-23T10:34:24.402Z",
    "ultimo_trofeo": "2026-09-15T17:47:07.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "OTJ": {
-   "ultimo_controllo": "2026-12-22T06:12:02.334Z",
+   "ultimo_controllo": "2026-12-23T10:34:57.512Z",
    "ultimo_trofeo": "2026-09-29T19:35:11.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
@@ -190,11 +190,11 @@
    "nuovi_7_giorni": 0
   },
   "WOE": {
-   "ultimo_controllo": "2026-12-23T02:38:18.102Z",
-   "ultimo_trofeo": "2026-12-23T02:16:40.000Z",
+   "ultimo_controllo": "2026-12-23T10:29:43.821Z",
+   "ultimo_trofeo": "2026-12-23T10:15:34.000Z",
    "attiva": true,
-   "nuovi_7_giorni": 17,
-   "preparazione": "2026-12-23T02:38:18.102Z"
+   "nuovi_7_giorni": 34,
+   "preparazione": "2026-12-23T10:29:43.821Z"
   },
   "Y24WOE": {
    "ultimo_controllo": "2026-12-22T10:12:43.402Z",
@@ -226,7 +226,7 @@
    "nuovi_7_giorni": 0
   },
   "ONE": {
-   "ultimo_controllo": "2026-12-23T02:38:52.133Z",
+   "ultimo_controllo": "2026-12-23T10:30:19.053Z",
    "ultimo_trofeo": "2026-12-15T16:43:06.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0
@@ -351,10 +351,10 @@
    "nuovi_7_giorni": 0
   },
   "THB": {
-   "ultimo_controllo": "2026-12-23T02:39:26.143Z",
+   "ultimo_controllo": "2026-12-23T10:30:54.351Z",
    "nuovi_7_giorni": 0,
    "attiva": true,
-   "preparazione": "2026-12-23T02:39:26.144Z"
+   "preparazione": "2026-12-23T10:30:54.351Z"
   },
   "ELD": {
    "ultimo_controllo": "2026-12-22T07:39:05.051Z",
@@ -380,11 +380,11 @@
    "nuovi_7_giorni": 0
   },
   "DOM": {
-   "ultimo_controllo": "2026-12-23T02:40:00.062Z",
+   "ultimo_controllo": "2026-12-23T10:31:29.361Z",
    "attiva": true,
-   "nuovi_7_giorni": 408,
+   "nuovi_7_giorni": 382,
    "ultimo_trofeo": "2026-12-22T19:21:05.000Z",
-   "preparazione": "2026-12-23T02:40:00.062Z"
+   "preparazione": "2026-12-23T10:31:29.361Z"
   },
   "RIX": {
    "ultimo_controllo": "2026-12-22T09:13:23.753Z",
@@ -416,7 +416,7 @@
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2026-12-23T02:43:24.248Z",
+ "aggiornato": "2026-12-23T10:34:57.524Z",
  "calendario": [
   {
    "set": "FRA",
@@ -466,21 +466,6 @@
    "sezione": "Sealed and Traditional Sealed",
    "dal": "2026-11-10",
    "al": "2026-11-24"
-  },
-  {
-   "set": "TDM",
-   "evento": "Tarkir: Dragonstorm",
-   "sezione": "Flashback Premier Draft",
-   "dal": "2026-11-13",
-   "al": "2026-11-22"
-  },
-  {
-   "set": "TRK",
-   "evento": "Arena Direct for Magic: The Gathering | Star Trek Collector Booster boxes",
-   "sezione": "Arena Direct",
-   "dal": "2026-11-13",
-   "al": "2026-11-22",
-   "tipo_direct": "collector"
   },
   {
    "set": "TRK",
@@ -633,7 +618,7 @@
    "al": "2027-02-01"
   }
  ],
- "calendario_letto": "2026-12-22T22:10:40.337Z",
+ "calendario_letto": "2026-12-23T10:27:19.094Z",
  "in_preparazione": [
   "TRK",
   "DOM",
