@@ -2,10 +2,10 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2026-12-24T03:28:39.751Z",
-   "ultimo_trofeo": "2026-12-24T03:14:36.000Z",
-   "nuovi_7_giorni": 1378,
-   "preparazione": "2026-12-24T03:28:39.751Z"
+   "ultimo_controllo": "2026-12-24T11:43:05.201Z",
+   "ultimo_trofeo": "2026-12-24T11:25:37.000Z",
+   "nuovi_7_giorni": 1369,
+   "preparazione": "2026-12-24T11:43:05.201Z"
   },
   "FRA": {
    "ultimo_controllo": "2026-12-23T23:19:13.478Z",
@@ -50,7 +50,7 @@
    "nuovi_7_giorni": 0
   },
   "ECL": {
-   "ultimo_controllo": "2026-12-24T03:29:14.531Z",
+   "ultimo_controllo": "2026-12-24T11:43:39.445Z",
    "ultimo_trofeo": "2026-12-20T22:04:20.000Z",
    "attiva": true,
    "nuovi_7_giorni": 128,
@@ -93,7 +93,7 @@
    "nuovi_7_giorni": 0
   },
   "TDM": {
-   "ultimo_controllo": "2026-12-24T03:29:49.365Z",
+   "ultimo_controllo": "2026-12-24T11:44:13.633Z",
    "ultimo_trofeo": "2026-11-25T03:21:07.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0
@@ -129,35 +129,35 @@
    "nuovi_7_giorni": 0
   },
   "DSK": {
-   "ultimo_controllo": "2026-12-23T10:32:05.377Z",
+   "ultimo_controllo": "2026-12-24T11:47:04.668Z",
    "ultimo_trofeo": "2026-07-29T09:04:12.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "Y25DSK": {
-   "ultimo_controllo": "2026-12-23T10:32:40.845Z",
+   "ultimo_controllo": "2026-12-24T11:47:38.635Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "BLB": {
-   "ultimo_controllo": "2026-12-23T10:33:16.361Z",
+   "ultimo_controllo": "2026-12-24T11:48:12.830Z",
    "ultimo_trofeo": "2026-04-13T18:03:28.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "Y25BLB": {
-   "ultimo_controllo": "2026-12-23T10:33:51.091Z",
+   "ultimo_controllo": "2026-12-24T11:48:47.053Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "MH3": {
-   "ultimo_controllo": "2026-12-23T10:34:24.402Z",
+   "ultimo_controllo": "2026-12-24T11:49:20.241Z",
    "ultimo_trofeo": "2026-09-15T17:47:07.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "OTJ": {
-   "ultimo_controllo": "2026-12-23T10:34:57.512Z",
+   "ultimo_controllo": "2026-12-24T11:49:53.428Z",
    "ultimo_trofeo": "2026-09-29T19:35:11.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
@@ -190,11 +190,11 @@
    "nuovi_7_giorni": 0
   },
   "WOE": {
-   "ultimo_controllo": "2026-12-24T03:30:23.944Z",
-   "ultimo_trofeo": "2026-12-24T03:21:22.000Z",
+   "ultimo_controllo": "2026-12-24T11:44:47.681Z",
+   "ultimo_trofeo": "2026-12-24T10:52:24.000Z",
    "attiva": true,
-   "nuovi_7_giorni": 86,
-   "preparazione": "2026-12-24T03:30:23.944Z"
+   "nuovi_7_giorni": 103,
+   "preparazione": "2026-12-24T11:44:47.681Z"
   },
   "Y24WOE": {
    "ultimo_controllo": "2026-12-22T10:12:43.402Z",
@@ -226,7 +226,7 @@
    "nuovi_7_giorni": 0
   },
   "ONE": {
-   "ultimo_controllo": "2026-12-24T03:30:58.393Z",
+   "ultimo_controllo": "2026-12-24T11:45:22.026Z",
    "ultimo_trofeo": "2026-12-15T16:43:06.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0
@@ -351,10 +351,10 @@
    "nuovi_7_giorni": 0
   },
   "THB": {
-   "ultimo_controllo": "2026-12-24T03:31:32.686Z",
+   "ultimo_controllo": "2026-12-24T11:45:56.165Z",
    "nuovi_7_giorni": 0,
    "attiva": true,
-   "preparazione": "2026-12-24T03:31:32.686Z"
+   "preparazione": "2026-12-24T11:45:56.165Z"
   },
   "ELD": {
    "ultimo_controllo": "2026-12-22T07:39:05.051Z",
@@ -380,9 +380,9 @@
    "nuovi_7_giorni": 0
   },
   "DOM": {
-   "ultimo_controllo": "2026-12-24T03:32:07.049Z",
+   "ultimo_controllo": "2026-12-24T11:46:30.377Z",
    "attiva": true,
-   "nuovi_7_giorni": 346,
+   "nuovi_7_giorni": 328,
    "ultimo_trofeo": "2026-12-22T19:21:05.000Z",
    "preparazione": "2026-12-23T23:18:39.290Z"
   },
@@ -416,7 +416,7 @@
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2026-12-24T03:35:33.139Z",
+ "aggiornato": "2026-12-24T11:49:53.439Z",
  "calendario": [
   {
    "set": "FRA",
@@ -618,7 +618,7 @@
    "al": "2027-02-01"
   }
  ],
- "calendario_letto": "2026-12-24T03:28:01.186Z",
+ "calendario_letto": "2026-12-24T11:42:27.807Z",
  "in_preparazione": [
   "TRK",
   "WOE",
