@@ -2,10 +2,10 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2026-12-24T23:36:51.182Z",
-   "ultimo_trofeo": "2026-12-24T23:33:44.000Z",
-   "nuovi_7_giorni": 1349,
-   "preparazione": "2026-12-24T23:36:51.183Z"
+   "ultimo_controllo": "2026-12-25T06:28:01.793Z",
+   "ultimo_trofeo": "2026-12-25T06:00:42.000Z",
+   "nuovi_7_giorni": 1331,
+   "preparazione": "2026-12-25T06:28:01.793Z"
   },
   "FRA": {
    "ultimo_controllo": "2026-12-24T23:40:51.931Z",
@@ -50,7 +50,7 @@
    "nuovi_7_giorni": 0
   },
   "ECL": {
-   "ultimo_controllo": "2026-12-24T23:37:26.406Z",
+   "ultimo_controllo": "2026-12-25T06:28:36.942Z",
    "ultimo_trofeo": "2026-12-20T22:04:20.000Z",
    "attiva": true,
    "nuovi_7_giorni": 128,
@@ -87,43 +87,43 @@
    "nuovi_7_giorni": 0
   },
   "Y25EOE": {
-   "ultimo_controllo": "2026-12-24T03:32:41.747Z",
+   "ultimo_controllo": "2026-12-25T06:32:08.671Z",
    "ultimo_trofeo": "2025-09-02T17:53:18.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "TDM": {
-   "ultimo_controllo": "2026-12-24T23:38:00.768Z",
+   "ultimo_controllo": "2026-12-25T06:29:12.306Z",
    "ultimo_trofeo": "2026-11-25T03:21:07.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0
   },
   "Y25TDM": {
-   "ultimo_controllo": "2026-12-24T03:33:16.778Z",
+   "ultimo_controllo": "2026-12-25T06:32:44.043Z",
    "ultimo_trofeo": "2025-05-13T18:01:25.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "DFT": {
-   "ultimo_controllo": "2026-12-24T03:33:52.397Z",
+   "ultimo_controllo": "2026-12-25T06:33:20.179Z",
    "ultimo_trofeo": "2026-09-22T03:57:07.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "Y25DFT": {
-   "ultimo_controllo": "2026-12-24T03:34:26.651Z",
+   "ultimo_controllo": "2026-12-25T06:33:54.192Z",
    "ultimo_trofeo": "2025-03-19T03:22:54.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "PIO": {
-   "ultimo_controllo": "2026-12-24T03:34:59.883Z",
+   "ultimo_controllo": "2026-12-25T06:34:27.324Z",
    "ultimo_trofeo": "2026-11-13T15:35:22.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "FDN": {
-   "ultimo_controllo": "2026-12-24T03:35:33.121Z",
+   "ultimo_controllo": "2026-12-25T06:35:00.453Z",
    "ultimo_trofeo": "2026-06-15T16:26:39.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
@@ -190,11 +190,11 @@
    "nuovi_7_giorni": 0
   },
   "WOE": {
-   "ultimo_controllo": "2026-12-24T23:38:35.016Z",
-   "ultimo_trofeo": "2026-12-24T23:24:08.000Z",
+   "ultimo_controllo": "2026-12-25T06:29:47.467Z",
+   "ultimo_trofeo": "2026-12-25T06:24:09.000Z",
    "attiva": true,
-   "nuovi_7_giorni": 135,
-   "preparazione": "2026-12-24T23:38:35.016Z"
+   "nuovi_7_giorni": 150,
+   "preparazione": "2026-12-25T06:29:47.467Z"
   },
   "Y24WOE": {
    "ultimo_controllo": "2026-12-22T10:12:43.402Z",
@@ -226,7 +226,7 @@
    "nuovi_7_giorni": 0
   },
   "ONE": {
-   "ultimo_controllo": "2026-12-24T23:39:09.054Z",
+   "ultimo_controllo": "2026-12-25T06:30:22.641Z",
    "ultimo_trofeo": "2026-12-15T16:43:06.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0
@@ -351,10 +351,10 @@
    "nuovi_7_giorni": 0
   },
   "THB": {
-   "ultimo_controllo": "2026-12-24T23:39:43.125Z",
+   "ultimo_controllo": "2026-12-25T06:30:57.860Z",
    "nuovi_7_giorni": 0,
    "attiva": true,
-   "preparazione": "2026-12-24T23:39:43.125Z"
+   "preparazione": "2026-12-25T06:30:57.860Z"
   },
   "ELD": {
    "ultimo_controllo": "2026-12-22T07:39:05.051Z",
@@ -380,9 +380,9 @@
    "nuovi_7_giorni": 0
   },
   "DOM": {
-   "ultimo_controllo": "2026-12-24T23:40:17.291Z",
+   "ultimo_controllo": "2026-12-25T06:31:33.244Z",
    "attiva": true,
-   "nuovi_7_giorni": 290,
+   "nuovi_7_giorni": 266,
    "ultimo_trofeo": "2026-12-22T19:21:05.000Z",
    "preparazione": "2026-12-23T23:18:39.290Z"
   },
@@ -416,7 +416,7 @@
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2026-12-24T23:43:42.836Z",
+ "aggiornato": "2026-12-25T06:35:00.471Z",
  "calendario": [
   {
    "set": "FRA",
@@ -459,13 +459,6 @@
    "sezione": "Sealed and Traditional Sealed",
    "dal": "2026-11-10",
    "al": "2026-12-08"
-  },
-  {
-   "set": "TRK",
-   "evento": "Magic: The Gathering | Star Trek Traditional Sealed",
-   "sezione": "Sealed and Traditional Sealed",
-   "dal": "2026-11-10",
-   "al": "2026-11-24"
   },
   {
    "set": "TRK",
@@ -618,7 +611,7 @@
    "al": "2027-02-01"
   }
  ],
- "calendario_letto": "2026-12-24T18:56:47.605Z",
+ "calendario_letto": "2026-12-25T06:27:23.805Z",
  "in_preparazione": [
   "TRK",
   "WOE",
