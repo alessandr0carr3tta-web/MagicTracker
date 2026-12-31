@@ -2,10 +2,10 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2026-12-30T23:47:05.747Z",
-   "ultimo_trofeo": "2026-12-30T23:44:27.000Z",
-   "nuovi_7_giorni": 1316,
-   "preparazione": "2026-12-30T23:47:05.747Z"
+   "ultimo_controllo": "2026-12-31T06:51:35.987Z",
+   "ultimo_trofeo": "2026-12-31T06:51:08.000Z",
+   "nuovi_7_giorni": 1335,
+   "preparazione": "2026-12-31T06:51:35.987Z"
   },
   "FRA": {
    "ultimo_controllo": "2026-12-30T17:51:35.276Z",
@@ -50,7 +50,7 @@
    "nuovi_7_giorni": 0
   },
   "ECL": {
-   "ultimo_controllo": "2026-12-30T23:47:41.286Z",
+   "ultimo_controllo": "2026-12-31T06:52:12.097Z",
    "ultimo_trofeo": "2026-12-20T22:04:20.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0,
@@ -63,11 +63,11 @@
    "nuovi_7_giorni": 0
   },
   "TLA": {
-   "ultimo_controllo": "2026-12-30T23:48:17.833Z",
+   "ultimo_controllo": "2026-12-31T06:52:47.937Z",
    "ultimo_trofeo": "2026-08-03T17:46:01.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0,
-   "preparazione": "2026-12-30T23:48:17.833Z"
+   "preparazione": "2026-12-31T06:52:47.937Z"
   },
   "OM1": {
    "ultimo_controllo": "2026-12-30T23:52:25.808Z",
@@ -94,43 +94,43 @@
    "nuovi_7_giorni": 0
   },
   "TDM": {
-   "ultimo_controllo": "2026-12-30T23:48:53.678Z",
+   "ultimo_controllo": "2026-12-31T06:53:23.082Z",
    "ultimo_trofeo": "2026-11-25T03:21:07.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0
   },
   "Y25TDM": {
-   "ultimo_controllo": "2026-12-29T13:47:35.886Z",
+   "ultimo_controllo": "2026-12-31T06:55:43.382Z",
    "ultimo_trofeo": "2025-05-13T18:01:25.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "DFT": {
-   "ultimo_controllo": "2026-12-29T13:48:10.771Z",
+   "ultimo_controllo": "2026-12-31T06:56:19.210Z",
    "ultimo_trofeo": "2026-09-22T03:57:07.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "Y25DFT": {
-   "ultimo_controllo": "2026-12-29T13:48:44.178Z",
+   "ultimo_controllo": "2026-12-31T06:56:54.215Z",
    "ultimo_trofeo": "2025-03-19T03:22:54.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "PIO": {
-   "ultimo_controllo": "2026-12-29T13:49:17.327Z",
+   "ultimo_controllo": "2026-12-31T06:57:27.324Z",
    "ultimo_trofeo": "2026-11-13T15:35:22.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "FDN": {
-   "ultimo_controllo": "2026-12-29T13:49:50.476Z",
+   "ultimo_controllo": "2026-12-31T06:58:00.428Z",
    "ultimo_trofeo": "2026-06-15T16:26:39.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "DSK": {
-   "ultimo_controllo": "2026-12-29T13:50:23.629Z",
+   "ultimo_controllo": "2026-12-31T06:58:33.543Z",
    "ultimo_trofeo": "2026-07-29T09:04:12.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
@@ -191,10 +191,10 @@
    "nuovi_7_giorni": 0
   },
   "WOE": {
-   "ultimo_controllo": "2026-12-30T23:49:29.092Z",
+   "ultimo_controllo": "2026-12-31T06:53:57.933Z",
    "ultimo_trofeo": "2026-12-30T14:27:56.000Z",
    "attiva": true,
-   "nuovi_7_giorni": 401,
+   "nuovi_7_giorni": 377,
    "preparazione": "2026-12-30T23:49:29.092Z"
   },
   "Y24WOE": {
@@ -352,11 +352,11 @@
    "nuovi_7_giorni": 0
   },
   "THB": {
-   "ultimo_controllo": "2026-12-30T23:50:04.243Z",
-   "nuovi_7_giorni": 88,
+   "ultimo_controllo": "2026-12-31T06:54:33.088Z",
+   "nuovi_7_giorni": 101,
    "attiva": true,
-   "preparazione": "2026-12-30T23:50:04.243Z",
-   "ultimo_trofeo": "2026-12-30T23:47:35.000Z"
+   "preparazione": "2026-12-31T06:54:33.088Z",
+   "ultimo_trofeo": "2026-12-31T06:47:33.000Z"
   },
   "ELD": {
    "ultimo_controllo": "2026-12-22T07:39:05.051Z",
@@ -382,7 +382,7 @@
    "nuovi_7_giorni": 0
   },
   "DOM": {
-   "ultimo_controllo": "2026-12-30T23:50:39.265Z",
+   "ultimo_controllo": "2026-12-31T06:55:08.310Z",
    "attiva": true,
    "nuovi_7_giorni": 0,
    "ultimo_trofeo": "2026-12-22T19:21:05.000Z",
@@ -418,7 +418,7 @@
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2026-12-30T23:54:08.249Z",
+ "aggiornato": "2026-12-31T06:58:33.563Z",
  "calendario": [
   {
    "set": "FRA",
@@ -468,13 +468,6 @@
    "sezione": "Magic: The Gathering | Star Trek Contender Draft",
    "dal": "2026-11-23",
    "al": "2026-12-15"
-  },
-  {
-   "set": "SIR",
-   "evento": "Shadows over Innistrad Remastered (Abominable All-Stars)",
-   "sezione": "Flashback Premier Draft",
-   "dal": "2026-11-23",
-   "al": "2026-11-30"
   },
   {
    "set": "TRK",
@@ -620,10 +613,9 @@
    "al": "2027-02-01"
   }
  ],
- "calendario_letto": "2026-12-30T17:46:56.082Z",
+ "calendario_letto": "2026-12-31T06:50:58.925Z",
  "in_preparazione": [
   "TRK",
-  "WOE",
   "THB",
   "TLA"
  ],
