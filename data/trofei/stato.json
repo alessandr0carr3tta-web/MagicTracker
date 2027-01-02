@@ -2,10 +2,10 @@
  "espansioni": {
   "TRK": {
    "attiva": true,
-   "ultimo_controllo": "2027-01-02T01:19:35.198Z",
-   "ultimo_trofeo": "2027-01-02T01:08:52.000Z",
-   "nuovi_7_giorni": 1465,
-   "preparazione": "2027-01-02T01:19:35.198Z"
+   "ultimo_controllo": "2027-01-02T07:52:25.643Z",
+   "ultimo_trofeo": "2027-01-02T07:50:42.000Z",
+   "nuovi_7_giorni": 1478,
+   "preparazione": "2027-01-02T07:52:25.643Z"
   },
   "FRA": {
    "ultimo_controllo": "2027-01-01T20:08:28.010Z",
@@ -50,7 +50,7 @@
    "nuovi_7_giorni": 0
   },
   "ECL": {
-   "ultimo_controllo": "2027-01-02T01:20:10.447Z",
+   "ultimo_controllo": "2027-01-02T07:53:00.275Z",
    "ultimo_trofeo": "2026-12-20T22:04:20.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0,
@@ -63,11 +63,11 @@
    "nuovi_7_giorni": 0
   },
   "TLA": {
-   "ultimo_controllo": "2027-01-02T01:20:45.564Z",
+   "ultimo_controllo": "2027-01-02T07:53:34.732Z",
    "ultimo_trofeo": "2026-08-03T17:46:01.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0,
-   "preparazione": "2027-01-02T01:20:45.564Z"
+   "preparazione": "2027-01-02T07:53:34.732Z"
   },
   "OM1": {
    "ultimo_controllo": "2027-01-02T01:24:51.611Z",
@@ -94,43 +94,43 @@
    "nuovi_7_giorni": 0
   },
   "TDM": {
-   "ultimo_controllo": "2027-01-02T01:21:20.848Z",
+   "ultimo_controllo": "2027-01-02T07:54:09.230Z",
    "ultimo_trofeo": "2026-11-25T03:21:07.000Z",
    "attiva": true,
    "nuovi_7_giorni": 0
   },
   "Y25TDM": {
-   "ultimo_controllo": "2027-01-01T11:30:56.994Z",
+   "ultimo_controllo": "2027-01-02T07:56:25.716Z",
    "ultimo_trofeo": "2025-05-13T18:01:25.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "DFT": {
-   "ultimo_controllo": "2027-01-01T11:31:32.148Z",
+   "ultimo_controllo": "2027-01-02T07:57:00.444Z",
    "ultimo_trofeo": "2026-09-22T03:57:07.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "Y25DFT": {
-   "ultimo_controllo": "2027-01-01T11:32:05.612Z",
+   "ultimo_controllo": "2027-01-02T07:57:34.434Z",
    "ultimo_trofeo": "2025-03-19T03:22:54.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "PIO": {
-   "ultimo_controllo": "2027-01-01T11:32:38.740Z",
+   "ultimo_controllo": "2027-01-02T07:58:08.018Z",
    "ultimo_trofeo": "2026-11-13T15:35:22.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "FDN": {
-   "ultimo_controllo": "2027-01-01T11:33:11.839Z",
+   "ultimo_controllo": "2027-01-02T07:58:41.147Z",
    "ultimo_trofeo": "2026-06-15T16:26:39.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
   },
   "DSK": {
-   "ultimo_controllo": "2027-01-01T11:33:44.937Z",
+   "ultimo_controllo": "2027-01-02T07:59:14.278Z",
    "ultimo_trofeo": "2026-07-29T09:04:12.000Z",
    "attiva": false,
    "nuovi_7_giorni": 0
@@ -191,10 +191,10 @@
    "nuovi_7_giorni": 0
   },
   "WOE": {
-   "ultimo_controllo": "2027-01-02T01:21:56.163Z",
+   "ultimo_controllo": "2027-01-02T07:54:43.169Z",
    "ultimo_trofeo": "2026-12-30T14:27:56.000Z",
    "attiva": true,
-   "nuovi_7_giorni": 279,
+   "nuovi_7_giorni": 258,
    "preparazione": "2026-12-30T23:49:29.092Z"
   },
   "Y24WOE": {
@@ -352,11 +352,11 @@
    "nuovi_7_giorni": 0
   },
   "THB": {
-   "ultimo_controllo": "2027-01-02T01:22:31.056Z",
-   "nuovi_7_giorni": 205,
+   "ultimo_controllo": "2027-01-02T07:55:17.330Z",
+   "nuovi_7_giorni": 220,
    "attiva": true,
-   "preparazione": "2027-01-02T01:22:31.056Z",
-   "ultimo_trofeo": "2027-01-02T00:58:57.000Z"
+   "preparazione": "2027-01-02T07:55:17.330Z",
+   "ultimo_trofeo": "2027-01-02T07:44:16.000Z"
   },
   "ELD": {
    "ultimo_controllo": "2026-12-22T07:39:05.051Z",
@@ -382,7 +382,7 @@
    "nuovi_7_giorni": 0
   },
   "DOM": {
-   "ultimo_controllo": "2027-01-02T01:23:06.003Z",
+   "ultimo_controllo": "2027-01-02T07:55:51.533Z",
    "attiva": true,
    "nuovi_7_giorni": 0,
    "ultimo_trofeo": "2026-12-22T19:21:05.000Z",
@@ -418,28 +418,14 @@
  },
  "rotazione": 0,
  "principale": "TRK",
- "aggiornato": "2027-01-02T01:26:33.632Z",
+ "aggiornato": "2027-01-02T07:59:14.294Z",
  "calendario": [
-  {
-   "set": "FRA",
-   "evento": "Reality Fracture",
-   "sezione": "Pick-Two Draft",
-   "dal": "2026-09-29",
-   "al": "2026-12-02"
-  },
   {
    "set": "TRK",
    "evento": "Magic: The Gathering | Star Trek",
    "sezione": "Premier Draft",
    "dal": "2026-11-10",
    "al": "2027-02-02"
-  },
-  {
-   "set": "FRA",
-   "evento": "Reality Fracture",
-   "sezione": "Premier Draft",
-   "dal": "2026-11-10",
-   "al": "2026-12-02"
   },
   {
    "set": "TRK",
@@ -613,7 +599,7 @@
    "al": "2027-02-01"
   }
  ],
- "calendario_letto": "2027-01-01T20:03:42.281Z",
+ "calendario_letto": "2027-01-02T07:51:49.018Z",
  "in_preparazione": [
   "TRK",
   "THB",
